@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D (Hindi, Paper Atlas look)",
-  "next_part": 15,
+  "next_part": 16,
   "total_parts": 15,
   "uploaded": [
     {
@@ -85,6 +85,12 @@
       "part": 14,
       "video_id": "eP2nGzu4aWY",
       "title": "रामायण भाग 14 | रावण का अंत और विभीषण का राज्याभिषेक | Ramayan Part 14 #shorts",
+      "privacy": "public"
+    },
+    {
+      "part": 15,
+      "video_id": "o62CxfzG-8A",
+      "title": "रामायण भाग 15 | अयोध्या वापसी और रामराज्य | Ramayan Part 15 #shorts",
       "privacy": "public"
     }
   ]

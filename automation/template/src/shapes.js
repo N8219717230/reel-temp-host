@@ -241,3 +241,10 @@ export function tenCrown(x, y, s = 1, rot = 0, a = 1) { ctx.save(); ctx.globalAl
   const pts = [[-330, 0], [-330, -120]]; for (let i = 0; i < 10; i++) { const px = -330 + i * 73 + 36; pts.push([px - 36, -120], [px, -240 - (i % 2 ? 0 : 40)]); } pts.push([330, -120], [330, 0]);
   cut(P_poly(pts), P.gold, { shadow: 0.6, edge: 5 }); cut(P_rr(-340, -30, 680, 50, 10), '#A87A22', { shadow: 0.4, edge: 4 });
   for (let i = 0; i < 5; i++) cut(P_circ(-240 + i * 120, -6, 18), P.crimson, { shadow: 0.2, edge: 2 }); ctx.restore(); }
+
+/** diya: small clay lamp with a paper flame (Part 15) */
+export function diya(x, y, s = 1, t = 0, seed = 0, lit = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  cut(() => { ctx.beginPath(); ctx.moveTo(-60, -34); ctx.lineTo(60, -34); ctx.quadraticCurveTo(52, 22, 0, 26); ctx.quadraticCurveTo(-52, 22, -60, -34); ctx.closePath(); }, '#C97B3E', { shadow: 0.6, edge: 4 });
+  cut(P_poly([[56, -30], [96, -44], [66, -14]]), '#C97B3E', { shadow: 0.4, edge: 3 });
+  ctx.restore(); if (lit > 0) { ctx.save(); ctx.globalAlpha = clamp(lit); flame(x + 10 * s, y - 34 * s, 0.28 * s, t, seed); ctx.restore(); } }
+export function diyaRow(x0, x1, y, n, s, t, lit = 1) { for (let i = 0; i < n; i++) diya(lerp(x0, x1, n === 1 ? 0.5 : i / (n - 1)), y, s, t, i, clamp(lit * n - i)); }
