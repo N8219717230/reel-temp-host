@@ -1,8 +1,6 @@
 {"per": 4, "queries": [
-{"id":"cusco","q":"Cusco Plaza de Armas"},
-{"id":"inkatrail","q":"Inca Trail stone steps Peru"},
-{"id":"chasqui","q":"Guaman Poma chasqui messenger drawing"},
-{"id":"bridge","q":"Q'eswachaka rope bridge"},
-{"id":"llamas","q":"llama caravan Andes Inca road"},
-{"id":"machu","q":"Machu Picchu"}
+{"id":"chasqui","q":"chasqui Inca runner"},
+{"id":"llamas","q":"llamas Peru highlands"},
+{"id":"inkatrail","q":"Inca Trail Peru"},
+{"id":"chaski","q":"Inca messenger Nueva corónica"}
 ]}
