@@ -1,6 +1,15 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 1,
-  "used_topics": [],
-  "uploaded": []
+  "next_fact": 2,
+  "used_topics": [
+    "Ram Setu built in five days"
+  ],
+  "uploaded": [
+    {
+      "fact": 1,
+      "video_id": "TORtuKbrkkM",
+      "title": "राम सेतु सिर्फ पाँच दिन में? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Ram Setu built in five days (Valmiki Ramayana, Yuddha Kanda 22)"
+    }
+  ]
 }

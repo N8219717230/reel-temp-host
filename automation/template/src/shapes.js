@@ -248,3 +248,17 @@ export function diya(x, y, s = 1, t = 0, seed = 0, lit = 1) { ctx.save(); ctx.tr
   cut(P_poly([[56, -30], [96, -44], [66, -14]]), '#C97B3E', { shadow: 0.4, edge: 3 });
   ctx.restore(); if (lit > 0) { ctx.save(); ctx.globalAlpha = clamp(lit); flame(x + 10 * s, y - 34 * s, 0.28 * s, t, seed); ctx.restore(); } }
 export function diyaRow(x0, x1, y, n, s, t, lit = 1) { for (let i = 0; i < n; i++) diya(lerp(x0, x1, n === 1 ? 0.5 : i / (n - 1)), y, s, t, i, clamp(lit * n - i)); }
+// ── Fact shapes ──
+/** subscribe button: crimson paper pill with a white triangle and a gold bell */
+export function subButton(x, y, s = 1, press = 0) { ctx.save(); ctx.translate(x, y + press * 8); ctx.scale(s, s);
+  cut(P_rr(-230, -70, 460, 140, 70), P.crimson, { shadow: 0.7, edge: 5 });
+  cut(P_poly([[-120, -36], [-120, 36], [-62, 0]]), '#F3E9D2', { shadow: 0.3, edge: 3 });
+  cut(P_rr(-30, -22, 220, 44, 22), '#F3E9D2', { shadow: 0.2, edge: 3 });
+  ctx.restore(); }
+export function bell(x, y, s = 1, swing = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(swing); ctx.scale(s, s);
+  cut(() => { ctx.beginPath(); ctx.moveTo(-90, 60); ctx.quadraticCurveTo(-80, -10, -50, -60); ctx.quadraticCurveTo(0, -110, 50, -60); ctx.quadraticCurveTo(80, -10, 90, 60); ctx.closePath(); }, P.gold, { shadow: 0.6, edge: 4 });
+  cut(P_circ(0, 82, 22), '#A87A22', { shadow: 0.3, edge: 3 }); ctx.restore(); }
+/** a stone with a word written on it */
+export function runeStone(x, y, s = 1, text = 'राम', a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
+  cut(P_poly([[-150, 0], [-130, -110], [-40, -170], [80, -160], [150, -80], [140, 0]]), '#8D8A84', { shadow: 0.7, edge: 5 });
+  ctx.font = `700 90px "Noto Serif Devanagari", serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = P.crimson; ctx.fillText(text, 0, -75); ctx.restore(); }
