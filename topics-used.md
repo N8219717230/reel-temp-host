@@ -17,3 +17,4 @@
 - Lord Timothy Dexter, Newburyport warming pans, coal to Newcastle and mittens, 1790s (used 2026-11-27)
 - The tomato is a vegetable, Nix v. Hedden Supreme Court tariff case 1893 (used 2026-11-28)
 - Operation Cat Drop, RAF parachuting cats into Sarawak after DDT, 1960 (used 2026-11-29)
+- Sealand, Roy Bates's sea fort country and the 1968 court ruling, 1967 (used 2026-11-30)
