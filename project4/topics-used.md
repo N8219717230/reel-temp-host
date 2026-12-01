@@ -13,3 +13,4 @@
 - Magellan's circumnavigation, 1519-1522 (used 2026-11-28, https://youtube.com/watch?v=40J-p5HsKE4)
 - The Inca road system (Qhapaq Nan) (used 2026-11-29, https://youtube.com/watch?v=V6cqtJrEGG4)
 - The Mongol Empire under Genghis Khan (used 2026-11-30, https://youtube.com/watch?v=bi8TvIOvWiY)
+- The Panama Canal (used 2026-12-01, https://youtube.com/watch?v=vr2aETnvpJU)
