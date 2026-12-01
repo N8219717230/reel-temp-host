@@ -18,3 +18,4 @@
 - The tomato is a vegetable, Nix v. Hedden Supreme Court tariff case 1893 (used 2026-11-28)
 - Operation Cat Drop, RAF parachuting cats into Sarawak after DDT, 1960 (used 2026-11-29)
 - Sealand, Roy Bates's sea fort country and the 1968 court ruling, 1967 (used 2026-11-30)
+- The Captain of Köpenick, Wilhelm Voigt's uniform con, Berlin 1906 (used 2026-12-01)
