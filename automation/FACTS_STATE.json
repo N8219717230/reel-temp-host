@@ -1,8 +1,9 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 2,
+  "next_fact": 3,
   "used_topics": [
-    "Ram Setu built in five days"
+    "Ram Setu built in five days",
+    "Ganesha wrote the Mahabharata as Vyasa dictated"
   ],
   "uploaded": [
     {
@@ -10,6 +11,12 @@
       "video_id": "TORtuKbrkkM",
       "title": "राम सेतु सिर्फ पाँच दिन में? | रामायण महाभारत तथ्य #shorts",
       "topic": "Ram Setu built in five days (Valmiki Ramayana, Yuddha Kanda 22)"
+    },
+    {
+      "fact": 2,
+      "video_id": "gX6rsj8Efk0",
+      "title": "महाभारत किसने लिखी? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Ganesha wrote the Mahabharata as Vyasa dictated (Adi Parva frame story)"
     }
   ]
 }

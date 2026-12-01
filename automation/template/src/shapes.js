@@ -262,3 +262,24 @@ export function bell(x, y, s = 1, swing = 0) { ctx.save(); ctx.translate(x, y); 
 export function runeStone(x, y, s = 1, text = 'राम', a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
   cut(P_poly([[-150, 0], [-130, -110], [-40, -170], [80, -160], [150, -80], [140, 0]]), '#8D8A84', { shadow: 0.7, edge: 5 });
   ctx.font = `700 90px "Noto Serif Devanagari", serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = P.crimson; ctx.fillText(text, 0, -75); ctx.restore(); }
+/** Ganesha: elephant-headed figure in saffron, gold crown, one tusk */
+export function ganesha(x, y, h = 560, dir = 1, arm = 0) { const s = h / 640; ctx.save(); ctx.translate(x, y); ctx.scale(s * dir, s);
+  cut(P_poly([[-80, -420], [80, -420], [130, 0], [-130, 0]]), '#D9772B'); cut(P_circ(0, -250, 95), '#E9A04A', { shadow: 0.4, edge: 4 });
+  rr(-110, -170, 220, 20, 6); ctx.fillStyle = P.gold; ctx.fill();
+  cut(P_rr(70, -400 + arm * 0.2, 36, 200, 18), '#D9772B', { shadow: 0.5, edge: 4 }); cut(P_rr(-106, -400, 36, 200, 18), '#D9772B', { shadow: 0.5, edge: 4 });
+  for (const k of [-1, 1]) cut(() => { ctx.beginPath(); ctx.ellipse(k * 105, -505, 62, 84, k * 0.2, 0, TAU); }, '#B7ADA0', { shadow: 0.5, edge: 4 });
+  cut(P_circ(0, -500, 84), '#A9A096', { shadow: 0.5, edge: 4 });
+  cut(() => { ctx.beginPath(); ctx.moveTo(-30, -470); ctx.quadraticCurveTo(-34, -360, 20, -340); ctx.quadraticCurveTo(70, -330, 56, -380); ctx.lineTo(34, -372); ctx.quadraticCurveTo(38, -392, 24, -396); ctx.quadraticCurveTo(30, -440, 30, -470); ctx.closePath(); }, '#A9A096', { shadow: 0.5, edge: 4 });
+  cut(P_poly([[44, -445], [78, -380], [52, -408]]), '#F7EFDC', { shadow: 0.3, edge: 3 });
+  for (const k of [-1, 1]) circle(k * 34, -520, 7, P.ink);
+  cut(P_poly([[-62, -570], [-70, -650], [-30, -610], [0, -668], [30, -610], [70, -650], [62, -570]]), P.gold, { shadow: 0.4, edge: 4 });
+  ctx.restore(); }
+/** palm-leaf manuscript; p = 0..1 how many lines are written */
+export function leaf(x, y, s = 1, p = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  cut(P_rr(-260, -90, 520, 180, 14), '#E6D7A0', { shadow: 0.8, edge: 5 });
+  const n = 6; for (let i = 0; i < n; i++) { const q = clamp(p * n - i); if (q > 0) { ctx.fillStyle = P.ink; ctx.fillRect(-225, -60 + i * 26, 450 * q, 7); } }
+  ctx.restore(); }
+/** a reed pen (kalam) pointing down-left, tip at (x, y) */
+export function kalam(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  cut(P_poly([[0, 0], [-14, -60], [200, -300], [222, -276], [18, -50]]), P.gold, { shadow: 0.6, edge: 4 }); cut(P_poly([[0, 0], [-14, -60], [18, -50]]), P.ink, { shadow: 0.2, edge: 2 });
+  ctx.restore(); }

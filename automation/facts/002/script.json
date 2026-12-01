@@ -1,0 +1,20 @@
+{
+ "title": "तथ्य 2: गणेश जी ने लिखी महाभारत",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Mahabharata, Adi Parva (introductory frame story, found in many recensions): Vyasa asks Brahma for a scribe, Ganesha agrees on the condition that his pen must not stop; Vyasa asks him to understand each verse before writing",
+  "hindu-blog.com 'Story of Ganesha writing Mahabharata'; Boldsky 'why Ved Vyasa chose Ganesha to write Mahabharata'; Yahoo/Newsroom 'how a god physically wrote the entire Mahabharata'; told as tradition, so the script says kaha jata hai"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, महाभारत को लिखने वाले स्वयं गणेश जी थे?", "caps": "क्या आप *जानते हैं | *महाभारत को | *लिखने वाले | स्वयं *गणेश जी | *थे"},
+  {"text": "कहा जाता है, महर्षि वेदव्यास महाभारत को बोलकर लिखवाना चाहते थे।", "caps": "*कहा जाता है | *महर्षि वेदव्यास | महाभारत को *बोलकर | *लिखवाना चाहते | *थे"},
+  {"text": "इसके लिए उन्होंने गणेश जी को चुना।", "caps": "इसके *लिए | उन्होंने *गणेश जी | को *चुना"},
+  {"text": "गणेश जी की शर्त थी, कलम बीच में बिल्कुल नहीं रुकेगी।", "caps": "*गणेश जी की | *शर्त थी | *कलम बीच में | बिल्कुल *नहीं रुकेगी"},
+  {"text": "व्यास जी बोले, हर श्लोक समझकर ही लिखना।", "caps": "*व्यास जी बोले | हर *श्लोक | समझकर *ही | *लिखना"},
+  {"text": "जब व्यास जी को समय चाहिए होता, वे कठिन श्लोक बोल देते थे।", "caps": "जब *व्यास जी | को *समय चाहिए | वे *कठिन श्लोक | बोल *देते थे"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।", "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
