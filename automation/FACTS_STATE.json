@@ -1,9 +1,10 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 3,
+  "next_fact": 4,
   "used_topics": [
     "Ram Setu built in five days",
-    "Ganesha wrote the Mahabharata as Vyasa dictated"
+    "Ganesha wrote the Mahabharata as Vyasa dictated",
+    "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun"
   ],
   "uploaded": [
     {
@@ -17,6 +18,12 @@
       "video_id": "gX6rsj8Efk0",
       "title": "महाभारत किसने लिखी? | रामायण महाभारत तथ्य #shorts",
       "topic": "Ganesha wrote the Mahabharata as Vyasa dictated (Adi Parva frame story)"
+    },
+    {
+      "fact": 3,
+      "video_id": "XkElryRiiRo",
+      "title": "हनुमान नाम कैसे पड़ा? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun (Valmiki Ramayana tradition)"
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+ "title": "तथ्य 3: हनुमान नाम कैसे पड़ा",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Valmiki Ramayana (Kishkindha Kanda 66 / Uttara Kanda 35-36 recension accounts): child Hanuman leaps at the sun taking it for a fruit; Indra strikes him with his vajra and his jaw (hanu) is disfigured",
+  "Britannica 'Hanuman'; Wikipedia 'Hanuman'; wisdomlib 'Ramayana of Valmiki'; Vedantu 'How Hanuman got his name': name derived from Sanskrit hanu (jaw); told as tradition, so the script says kaha jata hai"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, हनुमान जी को यह नाम कैसे मिला?", "caps": "क्या आप *जानते हैं | *हनुमान जी | को यह *नाम | कैसे *मिला"},
+  {"text": "कहा जाता है, बचपन में उन्होंने सूर्य को मीठा फल समझ लिया।", "caps": "*कहा जाता है | बचपन में *उन्होंने | *सूर्य को | मीठा *फल | समझ *लिया"},
+  {"text": "वे उसे पकड़ने के लिए आकाश में उछल पड़े।", "caps": "वे उसे *पकड़ने | के लिए *आकाश में | *उछल पड़े"},
+  {"text": "तब देवराज इंद्र ने अपने वज्र से प्रहार किया।", "caps": "तब *देवराज इंद्र | ने अपने *वज्र से | *प्रहार किया"},
+  {"text": "वज्र उनकी ठुड्डी पर लगा।", "caps": "*वज्र उनकी | *ठुड्डी | पर *लगा"},
+  {"text": "संस्कृत में ठुड्डी को हनु कहते हैं, इसीलिए नाम पड़ा हनुमान।", "caps": "*संस्कृत में | ठुड्डी को *हनु | कहते हैं *इसीलिए | नाम पड़ा *हनुमान"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।", "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

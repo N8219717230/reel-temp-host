@@ -283,3 +283,11 @@ export function leaf(x, y, s = 1, p = 1) { ctx.save(); ctx.translate(x, y); ctx.
 export function kalam(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
   cut(P_poly([[0, 0], [-14, -60], [200, -300], [222, -276], [18, -50]]), P.gold, { shadow: 0.6, edge: 4 }); cut(P_poly([[0, 0], [-14, -60], [18, -50]]), P.ink, { shadow: 0.2, edge: 2 });
   ctx.restore(); }
+/** big paper sun with glow rays (the "fruit" in the Hanuman story) */
+export function bigSun(x, y, r = 170, t = 0) { for (let i = 0; i < 12; i++) { const a = i / 12 * TAU + t * 0.2; ctx.save(); ctx.translate(x, y); ctx.rotate(a); cut(P_poly([[-26, -r - 14], [0, -r - 90], [26, -r - 14]]), '#F2C14E', { shadow: 0.3, edge: 3 }); ctx.restore(); }
+  cut(P_circ(x, y, r), '#EFA93A', { shadow: 0.6, edge: 5 }); cut(P_circ(x, y, r * 0.72), '#F6CF73', { shadow: 0.2, edge: 3 }); }
+/** Indra's vajra: gold double-pronged thunderbolt, centred on (x,y), pointing along rot */
+export function vajra(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  cut(P_rr(-26, -90, 52, 180, 20), '#A87A22', { shadow: 0.6, edge: 4 });
+  for (const k of [-1, 1]) { cut(P_poly([[-34, k * 80], [34, k * 80], [60, k * 150], [0, k * 230], [-60, k * 150]]), P.gold, { shadow: 0.6, edge: 4 }); cut(P_poly([[-14, k * 100], [14, k * 100], [0, k * 200]]), '#F6DFA0', { shadow: 0.2, edge: 2 }); }
+  ctx.restore(); }
