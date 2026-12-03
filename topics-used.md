@@ -20,3 +20,4 @@
 - Sealand, Roy Bates's sea fort country and the 1968 court ruling, 1967 (used 2026-11-30)
 - The Captain of Köpenick, Wilhelm Voigt's uniform con, Berlin 1906 (used 2026-12-01)
 - Clever Hans, the counting horse of Berlin, Pfungst's 1907 investigation (used 2026-12-02)
+- The Cottingley Fairies, Elsie Wright & Frances Griffiths fool Conan Doyle, 1917 (used 2026-12-03)
