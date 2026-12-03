@@ -291,3 +291,19 @@ export function vajra(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); c
   cut(P_rr(-26, -90, 52, 180, 20), '#A87A22', { shadow: 0.6, edge: 4 });
   for (const k of [-1, 1]) { cut(P_poly([[-34, k * 80], [34, k * 80], [60, k * 150], [0, k * 230], [-60, k * 150]]), P.gold, { shadow: 0.6, edge: 4 }); cut(P_poly([[-14, k * 100], [14, k * 100], [0, k * 200]]), '#F6DFA0', { shadow: 0.2, edge: 2 }); }
   ctx.restore(); }
+/** Fact 4 shapes: Mount Mandara (churning rod), Vasuki serpent, Kurma tortoise, milk-ocean waves, amrit kalash */
+export function mandara(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  cut(P_poly([[-230, 0], [-120, -330], [-40, -520], [0, -640], [50, -520], [130, -330], [230, 0]]), '#8D7A62', { shadow: 0.8, edge: 5 });
+  cut(P_poly([[-120, -330], [-40, -520], [0, -640], [50, -520], [130, -330], [60, -350], [10, -300], [-50, -360]]), '#C9BBA3', { shadow: 0.3, edge: 3 });
+  cut(P_poly([[-230, 0], [-150, -200], [-60, -120], [20, -230], [120, -100], [230, 0]]), '#6F5E49', { shadow: 0.4, edge: 3 });
+  ctx.restore(); }
+export function vasuki(x, y, w = 800, t = 0, amp = 50, hood = 1) { // serpent laid horizontally, head at right end
+  const n = 26, r0 = 44; for (let i = 0; i < n; i++) { const u = i / (n - 1), px = x - w / 2 + u * w, py = y + Math.sin(u * 9 + t * 3) * amp; cut(P_circ(px, py, r0 * (0.75 + 0.25 * u)), i % 2 ? '#2F5E57' : '#3E7A6C', { shadow: 0.3, edge: 3 }); }
+  if (hood) { const hx = x + w / 2 + 20, hy = y + Math.sin(9 + t * 3) * amp - 30; cut(P_poly([[hx - 40, hy + 60], [hx - 20, hy - 70], [hx + 50, hy - 100], [hx + 110, hy - 70], [hx + 130, hy + 60]]), '#2F5E57', { shadow: 0.6, edge: 4 }); cut(P_circ(hx + 50, hy - 20, 14), '#F4EBD2', { shadow: 0, edge: 0 }); cut(P_circ(hx + 54, hy - 20, 6), '#3E2C1E', { shadow: 0, edge: 0 }); } }
+export function kurma(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const b = Math.sin(t * 2) * 4;
+  for (const dx of [-170, 130]) cut(P_rr(dx, -30, 70, 60, 26), '#6C8F4E', { shadow: 0.5, edge: 3 });
+  cut(P_circ(250, -30 + b, 62), '#6C8F4E', { shadow: 0.6, edge: 4 }); cut(P_circ(268, -42 + b, 11), '#F4EBD2', { shadow: 0, edge: 0 }); cut(P_circ(272, -42 + b, 5), '#3E2C1E', { shadow: 0, edge: 0 });
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, -10, 240, 170, 0, Math.PI, 0); ctx.closePath(); }, '#4F6D4A', { shadow: 0.8, edge: 5 });
+  for (const [px, py] of [[-110, -80], [0, -110], [110, -80], [-50, -40], [60, -40]]) cut(P_poly([[px - 40, py], [px - 18, py - 38], [px + 18, py - 38], [px + 40, py], [px + 18, py + 30], [px - 18, py + 30]]), '#7F9E5C', { shadow: 0.2, edge: 2 });
+  ctx.restore(); }
+export function milkSea(t, y = 1250, h = 600) { cut(P_rr(-300, y, W + 600, h + 600, 0), '#E9EEF0', { shadow: 0, edge: 0 }); for (let i = 0; i < 3; i++) { const yy = y + i * 110; cut(() => { ctx.beginPath(); ctx.moveTo(-300, H + 300); ctx.lineTo(-300, yy); for (let X = -300; X <= W + 300; X += 40) ctx.lineTo(X, yy + Math.sin(X / 90 + t * 1.5 + i * 2) * 18); ctx.lineTo(W + 300, H + 300); ctx.closePath(); }, ['#F3F6F6', '#DCE6E8', '#C6D6DA'][i], { shadow: 0.4, edge: 3 }); } }

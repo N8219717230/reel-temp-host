@@ -1,10 +1,11 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 4,
+  "next_fact": 5,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
-    "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun"
+    "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun",
+    "Samudra Manthan: Mandara churning rod, Vasuki rope, Kurma tortoise"
   ],
   "uploaded": [
     {
@@ -24,6 +25,12 @@
       "video_id": "XkElryRiiRo",
       "title": "हनुमान नाम कैसे पड़ा? | रामायण महाभारत तथ्य #shorts",
       "topic": "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun (Valmiki Ramayana tradition)"
+    },
+    {
+      "fact": 4,
+      "video_id": "pmA_ZF0iqQg",
+      "title": "समुद्र मंथन की मथानी क्या थी? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Samudra Manthan: Mandara as churning rod, Vasuki as rope, Vishnu as Kurma holds the mountain (Puranas)"
     }
   ]
 }

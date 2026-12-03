@@ -1,0 +1,19 @@
+{
+ "title": "तथ्य 4: समुद्र मंथन की मथानी",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Samudra Manthana'; Britannica 'churning of the ocean of milk' / 'Kurma': devas and asuras churn the ocean using Mount Mandara as the churning rod and the serpent Vasuki as the rope; Vishnu as Kurma the tortoise supports the mountain on his back; amrita and Lakshmi emerge (Vishnu Purana, Bhagavata Purana, Mahabharata Adi Parva). Told as tradition, so the script says kaha jata hai"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, समुद्र मंथन में मथानी किसे बनाया गया था?", "caps": "क्या आप *जानते हैं | समुद्र *मंथन में | *मथानी | किसे *बनाया गया था"},
+  {"text": "कहा जाता है, देवताओं और असुरों ने मंदराचल पर्वत को मथानी बनाया।", "caps": "*कहा जाता है | देवताओं और *असुरों ने | *मंदराचल पर्वत | को *मथानी बनाया"},
+  {"text": "रस्सी बने नागराज वासुकि।", "caps": "*रस्सी बने | *नागराज वासुकि"},
+  {"text": "पर्वत डूबने लगा, तब भगवान विष्णु कछुआ बनकर आए।", "caps": "*पर्वत डूबने लगा | तब भगवान *विष्णु | *कछुआ बनकर | *आए"},
+  {"text": "उन्होंने पर्वत को अपनी पीठ पर थाम लिया।", "caps": "*उन्होंने पर्वत को | अपनी *पीठ पर | *थाम लिया"},
+  {"text": "इसी मंथन से अमृत और लक्ष्मी जी प्रकट हुईं।", "caps": "इसी *मंथन से | *अमृत और | *लक्ष्मी जी | *प्रकट हुईं"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।", "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
