@@ -307,3 +307,18 @@ export function kurma(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx
   for (const [px, py] of [[-110, -80], [0, -110], [110, -80], [-50, -40], [60, -40]]) cut(P_poly([[px - 40, py], [px - 18, py - 38], [px + 18, py - 38], [px + 40, py], [px + 18, py + 30], [px - 18, py + 30]]), '#7F9E5C', { shadow: 0.2, edge: 2 });
   ctx.restore(); }
 export function milkSea(t, y = 1250, h = 600) { cut(P_rr(-300, y, W + 600, h + 600, 0), '#E9EEF0', { shadow: 0, edge: 0 }); for (let i = 0; i < 3; i++) { const yy = y + i * 110; cut(() => { ctx.beginPath(); ctx.moveTo(-300, H + 300); ctx.lineTo(-300, yy); for (let X = -300; X <= W + 300; X += 40) ctx.lineTo(X, yy + Math.sin(X / 90 + t * 1.5 + i * 2) * 18); ctx.lineTo(W + 300, H + 300); ctx.closePath(); }, ['#F3F6F6', '#DCE6E8', '#C6D6DA'][i], { shadow: 0.4, edge: 3 }); } }
+
+/** a stack of palm-leaf manuscripts: n leaves rise from base (x,y); p 0..1 reveals them bottom-up; hi = index to tint crimson (-1 none) */
+export function pile(x, y, n = 10, s = 1, p = 1, hi = -1, wid = 420) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  for (let i = 0; i < n; i++) { const q = clamp(p * n - i); if (q <= 0) continue; const off = (i % 2 ? 14 : -14) + Math.sin(i * 2.3) * 8; ctx.save(); ctx.globalAlpha = Math.min(1, q * 1.5);
+    cut(P_rr(-wid / 2 + off, -(i + 1) * 46 * q, wid, 40, 8), i === hi ? P.crimson : (i % 3 === 0 ? '#E6D7A0' : i % 3 === 1 ? '#D9C58A' : '#EADFB4'), { shadow: 0.6, edge: 4 });
+    ctx.fillStyle = P.ink; ctx.globalAlpha *= 0.5; ctx.fillRect(-wid / 2 + 30 + off, -(i + 1) * 46 * q + 17, wid - 60, 5); ctx.restore(); }
+  ctx.restore();
+}
+/** a row of n equal blocks, one highlighted crimson (fraction picture) */
+export function fifths(x, y, n = 5, hi = 0, s = 1, p = 1) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  for (let i = 0; i < n; i++) { const q = clamp(p * n - i); if (q <= 0) continue; ctx.save(); ctx.globalAlpha = q; cut(P_rr(-n * 90 + i * 180 + 6, -120, 168, 240, 12), i === hi ? P.crimson : '#E6D7A0', { shadow: 0.7, edge: 5 }); ctx.restore(); }
+  ctx.restore();
+}

@@ -1,0 +1,20 @@
+{
+ "title": "तथ्य 5: सबसे लंबा महाकाव्य महाभारत",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Britannica 'Mahabharata': almost 100,000 couplets, about seven times the length of the Iliad and the Odyssey combined, 18 parvans plus Harivamsha; the Bhagavadgita is book 6; central plot little more than one fifth of the work",
+  "World History Encyclopedia 'Mahabharata': at 100,000 verses it is the longest epic poem ever written; includes the Bhagavad Gita"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, दुनिया का सबसे लंबा महाकाव्य कौन सा है?", "caps": "क्या आप *जानते हैं | दुनिया का *सबसे लंबा | *महाकाव्य | कौन सा *है"},
+  {"text": "वह है महाभारत, जिसमें लगभग एक लाख श्लोक हैं।", "caps": "वह है *महाभारत | जिसमें *लगभग | एक *लाख | श्लोक *हैं"},
+  {"text": "यह इलियड और ओडिसी को मिलाकर भी, लगभग सात गुना बड़ा है।", "caps": "यह *इलियड और | *ओडिसी को मिलाकर भी | लगभग *सात गुना | *बड़ा है"},
+  {"text": "इसके अठारह पर्व हैं।", "caps": "इसके *अठारह | *पर्व हैं"},
+  {"text": "भगवद्गीता भी, इसी महाभारत का हिस्सा है।", "caps": "*भगवद्गीता भी | इसी *महाभारत का | *हिस्सा है"},
+  {"text": "मुख्य कथा तो, पूरे ग्रंथ का केवल पाँचवाँ भाग है।", "caps": "*मुख्य कथा तो | पूरे *ग्रंथ का | केवल *पाँचवाँ | *भाग है"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।", "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

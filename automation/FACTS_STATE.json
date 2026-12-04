@@ -1,11 +1,12 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 5,
+  "next_fact": 6,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
     "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun",
-    "Samudra Manthan: Mandara churning rod, Vasuki rope, Kurma tortoise"
+    "Samudra Manthan: Mandara churning rod, Vasuki rope, Kurma tortoise",
+    "Mahabharata is the longest epic: ~100,000 couplets, ~7x Iliad+Odyssey, 18 parvas, Gita is part of it"
   ],
   "uploaded": [
     {
@@ -31,6 +32,12 @@
       "video_id": "pmA_ZF0iqQg",
       "title": "समुद्र मंथन की मथानी क्या थी? | रामायण महाभारत तथ्य #shorts",
       "topic": "Samudra Manthan: Mandara as churning rod, Vasuki as rope, Vishnu as Kurma holds the mountain (Puranas)"
+    },
+    {
+      "fact": 5,
+      "video_id": "c28v-lC0fYU",
+      "title": "सबसे लंबा महाकाव्य कौन सा? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Mahabharata longest epic (Britannica, World History Encyclopedia)"
     }
   ]
 }
