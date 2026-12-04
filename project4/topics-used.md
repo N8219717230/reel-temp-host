@@ -16,3 +16,4 @@
 - The Panama Canal (used 2026-12-01, https://youtube.com/watch?v=vr2aETnvpJU)
 - The Suez Canal and 1869 (used 2026-12-02, https://youtube.com/watch?v=SnE5yauraPo)
 - The Berlin Airlift, 1948-1949 (used 2026-12-03, https://youtube.com/watch?v=Ji5ij_eKQfI)
+- The Great Trek and the Boer republics (used 2026-12-04, https://youtube.com/watch?v=QxREROAYXFI)

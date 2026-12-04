@@ -1,8 +1,0 @@
-{"per": 4, "queries": [
- {"id": "wagon", "q": "Voortrekker ox wagon"},
- {"id": "monument", "q": "Voortrekker Monument Pretoria"},
- {"id": "bloodriver", "q": "Blood River laager wagons monument"},
- {"id": "retief", "q": "Piet Retief Voortrekker leader"},
- {"id": "bloem", "q": "Bloemfontein Orange Free State Raadsaal"},
- {"id": "drakensberg", "q": "Drakensberg mountains Natal"}
-]}
