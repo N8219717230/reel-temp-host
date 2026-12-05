@@ -1,12 +1,13 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 6,
+  "next_fact": 7,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
     "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun",
     "Samudra Manthan: Mandara churning rod, Vasuki rope, Kurma tortoise",
-    "Mahabharata is the longest epic: ~100,000 couplets, ~7x Iliad+Odyssey, 18 parvas, Gita is part of it"
+    "Mahabharata is the longest epic: ~100,000 couplets, ~7x Iliad+Odyssey, 18 parvas, Gita is part of it",
+    "Gayatri Ramayana: 24,000 verses, 24-syllable Gayatri mantra, first syllable of every 1000th verse (tradition)"
   ],
   "uploaded": [
     {
@@ -38,6 +39,12 @@
       "video_id": "c28v-lC0fYU",
       "title": "सबसे लंबा महाकाव्य कौन सा? | रामायण महाभारत तथ्य #shorts",
       "topic": "Mahabharata longest epic (Britannica, World History Encyclopedia)"
+    },
+    {
+      "fact": 6,
+      "video_id": "DGRhw6gzqbQ",
+      "title": "रामायण में छिपा गायत्री मंत्र? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Gayatri Ramayana: Valmiki Ramayana ~24,000 verses, Gayatri mantra 24 syllables, first syllable of every 1000th verse said to form it (tradition)"
     }
   ]
 }
