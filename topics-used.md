@@ -23,3 +23,4 @@
 - The Cottingley Fairies, Elsie Wright & Frances Griffiths fool Conan Doyle, 1917 (used 2026-12-03)
 - Sir Nils Olav, the knighted penguin of the Norwegian King's Guard, Edinburgh Zoo 1972-2016 (used 2026-12-04)
 - Napoleon's rabbit hunt, Berthier's tame rabbits swarm Napoleon, 1807 (used 2026-12-05)
+- Hutt River Province, Leonard Casley's wheat-quota secession and 1977 'war' on Australia, 1970 (used 2026-12-06)
