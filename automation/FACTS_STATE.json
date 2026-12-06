@@ -1,13 +1,14 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 7,
+  "next_fact": 8,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
     "Hanuman's name from jaw (hanu) struck by Indra's vajra after leaping at the sun",
     "Samudra Manthan: Mandara churning rod, Vasuki rope, Kurma tortoise",
     "Mahabharata is the longest epic: ~100,000 couplets, ~7x Iliad+Odyssey, 18 parvas, Gita is part of it",
-    "Gayatri Ramayana: 24,000 verses, 24-syllable Gayatri mantra, first syllable of every 1000th verse (tradition)"
+    "Gayatri Ramayana: 24,000 verses, 24-syllable Gayatri mantra, first syllable of every 1000th verse (tradition)",
+    "Mahabharata and the number 18: 18 parvas, 18-day Kurukshetra war, 18 akshauhini, Gita's 18 chapters"
   ],
   "uploaded": [
     {
@@ -45,6 +46,12 @@
       "video_id": "DGRhw6gzqbQ",
       "title": "रामायण में छिपा गायत्री मंत्र? | रामायण महाभारत तथ्य #shorts",
       "topic": "Gayatri Ramayana: Valmiki Ramayana ~24,000 verses, Gayatri mantra 24 syllables, first syllable of every 1000th verse said to form it (tradition)"
+    },
+    {
+      "fact": 7,
+      "video_id": "MEEVE_I1EN4",
+      "title": "महाभारत में अठारह का रहस्य? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Mahabharata and the number 18: 18 parvas, 18-day Kurukshetra war, 18 akshauhini, Gita's 18 chapters"
     }
   ]
 }
