@@ -1,0 +1,10 @@
+{"per": 4, "queries": [
+ {"id": "jefferson", "q": "Thomas Jefferson portrait Rembrandt Peale 1800"},
+ {"id": "keelboat", "q": "Lewis and Clark keelboat replica Missouri River"},
+ {"id": "mandan", "q": "Fort Mandan replica North Dakota"},
+ {"id": "greatfalls", "q": "Great Falls of the Missouri River Montana"},
+ {"id": "sacagawea", "q": "Lewis and Clark Sacagawea painting expedition"},
+ {"id": "bitterroot", "q": "Lolo Pass Bitterroot Mountains Lewis Clark Trail"},
+ {"id": "clatsop", "q": "Fort Clatsop replica Oregon"},
+ {"id": "columbia", "q": "Columbia River mouth Cape Disappointment Pacific"}
+]}
