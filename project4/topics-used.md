@@ -18,3 +18,4 @@
 - The Berlin Airlift, 1948-1949 (used 2026-12-03, https://youtube.com/watch?v=Ji5ij_eKQfI)
 - The Great Trek and the Boer republics (used 2026-12-04, https://youtube.com/watch?v=QxREROAYXFI)
 - The Trail of Tears (used 2026-12-05, https://youtube.com/watch?v=IlM2YmLrmzU)
+- Lewis and Clark expedition, 1804-1806 (used 2026-12-06, https://youtube.com/watch?v=_REV1b5VkVM)
