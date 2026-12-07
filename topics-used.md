@@ -24,3 +24,4 @@
 - Sir Nils Olav, the knighted penguin of the Norwegian King's Guard, Edinburgh Zoo 1972-2016 (used 2026-12-04)
 - Napoleon's rabbit hunt, Berthier's tame rabbits swarm Napoleon, 1807 (used 2026-12-05)
 - Hutt River Province, Leonard Casley's wheat-quota secession and 1977 'war' on Australia, 1970 (used 2026-12-06)
+- The Battle of Karánsebes, Austrian army fights itself over schnapps, 1788 (used 2026-12-07)
