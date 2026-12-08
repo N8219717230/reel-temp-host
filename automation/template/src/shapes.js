@@ -322,3 +322,18 @@ export function fifths(x, y, n = 5, hi = 0, s = 1, p = 1) {
   for (let i = 0; i < n; i++) { const q = clamp(p * n - i); if (q <= 0) continue; ctx.save(); ctx.globalAlpha = q; cut(P_rr(-n * 90 + i * 180 + 6, -120, 168, 240, 12), i === hi ? P.crimson : '#E6D7A0', { shadow: 0.7, edge: 5 }); ctx.restore(); }
   ctx.restore();
 }
+
+// Fact 9: Karna's divine armour (kavach) and earrings (kundal), cut paper in gold.
+export function kavach(x, y, s = 1, glow = 0, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
+  if (glow) { const g = ctx.createRadialGradient(0, 0, 20, 0, 0, 260); g.addColorStop(0, `rgba(242,193,78,${0.75 * glow})`); g.addColorStop(1, 'rgba(242,193,78,0)'); ctx.fillStyle = g; ctx.fillRect(-280, -280, 560, 560); }
+  cut(P_poly([[-150, -150], [-70, -170], [0, -140], [70, -170], [150, -150], [120, 40], [60, 150], [0, 180], [-60, 150], [-120, 40]]), P.gold, { shadow: 0.6, edge: 5 });
+  cut(P_poly([[-90, -100], [0, -80], [90, -100], [70, 20], [0, 110], [-70, 20]]), '#E2A93B', { shadow: 0.3, edge: 3 });
+  cut(P_circ(0, -10, 34), '#F7E3A1', { shadow: 0.3, edge: 3 });
+  ctx.restore(); }
+export function kundal(x, y, s = 1, glow = 0, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
+  if (glow) { const g = ctx.createRadialGradient(0, 0, 5, 0, 0, 120); g.addColorStop(0, `rgba(242,193,78,${0.7 * glow})`); g.addColorStop(1, 'rgba(242,193,78,0)'); ctx.fillStyle = g; ctx.fillRect(-130, -130, 260, 260); }
+  cut(P_circ(0, 0, 44), P.gold, { shadow: 0.5, edge: 4 }); cut(P_circ(0, 0, 22), '#F7E3A1', { shadow: 0.2, edge: 3 }); cut(P_poly([[-14, 40], [14, 40], [0, 110]]), '#E2A93B', { shadow: 0.4, edge: 3 });
+  ctx.restore(); }
+export function arrowFly(x, y, s = 1, dir = 1, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s * dir, s);
+  cut(P_rr(-150, -5, 280, 10, 4), '#6E4A30', { shadow: 0.4, edge: 2 }); cut(P_poly([[130, -20], [185, 0], [130, 20]]), '#8D8A84', { shadow: 0.4, edge: 3 }); cut(P_poly([[-150, 0], [-185, -22], [-120, 0], [-185, 22]]), '#C9772B', { shadow: 0.3, edge: 2 });
+  ctx.restore(); }

@@ -1,0 +1,27 @@
+{
+ "title": "तथ्य 9: कर्ण का कवच और कुंडल",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Yahoo Life Singapore 'How Karna was tricked into giving away his divine armour' (The Xennial, 2021): Karna born with kavach and kundal; Indra in disguise as a brahmin asked for them; Karna cut them off and gave them",
+  "sheokhanda.wordpress.com 'Karna son of Sun God': born with kavach and kundal from Surya; Indra came disguised as a poor Brahmin; Karna gave without flinching"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, कर्ण कवच और कुंडल के साथ ही पैदा हुए थे?",
+   "caps": "क्या आप *जानते हैं | *कर्ण | *कवच और | *कुंडल के साथ | *ही पैदा | हुए *थे"},
+  {"text": "कर्ण, सूर्य देव के पुत्र थे।",
+   "caps": "*कर्ण | *सूर्य देव | के *पुत्र | *थे"},
+  {"text": "कहा जाता है, जन्म से ही उनके पास, दिव्य कवच और कुंडल थे।",
+   "caps": "*कहा जाता है | *जन्म से ही | उनके *पास | *दिव्य कवच | और *कुंडल | *थे"},
+  {"text": "उनसे कोई भी वार, उन्हें भेद नहीं पाता था।",
+   "caps": "*उनसे कोई | भी *वार | उन्हें *भेद | नहीं *पाता था"},
+  {"text": "फिर एक दिन, इंद्र ब्राह्मण बनकर आए, और दान में कवच माँगा।",
+   "caps": "फिर *एक दिन | *इंद्र | *ब्राह्मण बनकर | *आए | और *दान में | *कवच माँगा"},
+  {"text": "कर्ण ने बिना झिझके, कवच और कुंडल दान कर दिए।",
+   "caps": "*कर्ण ने | बिना *झिझके | *कवच और | *कुंडल | *दान कर | *दिए"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

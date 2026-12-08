@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 9,
+  "next_fact": 10,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -9,7 +9,8 @@
     "Mahabharata is the longest epic: ~100,000 couplets, ~7x Iliad+Odyssey, 18 parvas, Gita is part of it",
     "Gayatri Ramayana: 24,000 verses, 24-syllable Gayatri mantra, first syllable of every 1000th verse (tradition)",
     "Mahabharata and the number 18: 18 parvas, 18-day Kurukshetra war, 18 akshauhini, Gita's 18 chapters",
-    "Kumbhakarna sleeps six months and wakes one day (tradition: Brahma's boon twisted; durations vary by source)"
+    "Kumbhakarna sleeps six months and wakes one day (tradition: Brahma's boon twisted; durations vary by source)",
+    "Karna's natural kavach and kundal given to Indra disguised as a Brahmin"
   ],
   "uploaded": [
     {
@@ -59,6 +60,12 @@
       "video_id": "vyqMN4y4EKM",
       "title": "कुंभकर्ण कितने महीने सोता था? | रामायण महाभारत तथ्य #shorts",
       "topic": "Kumbhakarna sleeps six months and wakes one day (tradition: Brahma's boon twisted; durations vary by source)"
+    },
+    {
+      "fact": 9,
+      "video_id": "4wjtxIm087A",
+      "title": "कर्ण का कवच और कुंडल? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Karna born with kavach and kundal; Indra in Brahmin disguise asked for them and Karna gave them (Yahoo Life Singapore, sheokhanda blog; Mahabharata tradition)"
     }
   ]
 }
