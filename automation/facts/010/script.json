@@ -1,0 +1,27 @@
+{
+ "title": "तथ्य 10: लक्ष्मण रेखा वाल्मीकि रामायण में नहीं",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Lakshmana rekha': 'This line is not featured in the original epic by Valmiki'; appears in later retellings (Radhey Shyam Ramayana; Mandodari's taunt in Ramcharitmanas Lanka Kanda)",
+  "DharmaRenaissance 'Lakshmanrekha in the Ramayana: why Valmiki omits it' (2025): Valmiki has no scene of Lakshmana drawing a protective line; motif is a later accretion popular in vernacular retellings and Ram Lila"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, लक्ष्मण रेखा, वाल्मीकि रामायण में है ही नहीं?",
+   "caps": "क्या आप *जानते हैं | *लक्ष्मण | *रेखा | *वाल्मीकि रामायण | में है *ही नहीं"},
+  {"text": "वाल्मीकि के अनुसार, सीता जी ने खुद, लक्ष्मण को, राम की खोज में भेजा।",
+   "caps": "*वाल्मीकि के अनुसार | *सीता जी ने | *खुद | *लक्ष्मण को | राम की *खोज में | *भेजा"},
+  {"text": "लक्ष्मण झिझके, पर आखिर चले गए।",
+   "caps": "*लक्ष्मण झिझके | पर *आखिर | *चले गए"},
+  {"text": "वहाँ कोई रेखा नहीं खिंची थी।",
+   "caps": "*वहाँ कोई | *रेखा | नहीं *खिंची थी"},
+  {"text": "तभी साधु के वेश में, रावण आया।",
+   "caps": "*तभी | *साधु के वेश में | *रावण | *आया"},
+  {"text": "कहा जाता है, रेखा की कथा, बाद की रामकथाओं और रामलीला से, प्रसिद्ध हुई।",
+   "caps": "*कहा जाता है | *रेखा की कथा | *बाद की | *रामकथाओं और | *रामलीला से | *प्रसिद्ध हुई"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 10,
+  "next_fact": 11,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -10,7 +10,8 @@
     "Gayatri Ramayana: 24,000 verses, 24-syllable Gayatri mantra, first syllable of every 1000th verse (tradition)",
     "Mahabharata and the number 18: 18 parvas, 18-day Kurukshetra war, 18 akshauhini, Gita's 18 chapters",
     "Kumbhakarna sleeps six months and wakes one day (tradition: Brahma's boon twisted; durations vary by source)",
-    "Karna's natural kavach and kundal given to Indra disguised as a Brahmin"
+    "Karna's natural kavach and kundal given to Indra disguised as a Brahmin",
+    "Lakshman Rekha is not in Valmiki's Ramayana: Sita sends Lakshmana to find Rama, no line drawn; motif from later retellings/Ram Lila (tradition)"
   ],
   "uploaded": [
     {
@@ -66,6 +67,12 @@
       "video_id": "4wjtxIm087A",
       "title": "कर्ण का कवच और कुंडल? | रामायण महाभारत तथ्य #shorts",
       "topic": "Karna born with kavach and kundal; Indra in Brahmin disguise asked for them and Karna gave them (Yahoo Life Singapore, sheokhanda blog; Mahabharata tradition)"
+    },
+    {
+      "fact": 10,
+      "video_id": "TQtgTYtCm58",
+      "title": "लक्ष्मण रेखा रामायण में है? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Lakshman Rekha is not in Valmiki's Ramayana: Sita sends Lakshmana to find Rama, no line drawn; motif from later retellings/Ram Lila (tradition) (Wikipedia 'Lakshmana rekha', DharmaRenaissance blog)"
     }
   ]
 }
