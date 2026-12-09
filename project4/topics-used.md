@@ -21,3 +21,4 @@
 - Lewis and Clark expedition, 1804-1806 (used 2026-12-06, https://youtube.com/watch?v=_REV1b5VkVM)
 - The Spice Islands and the Dutch East India Company (used 2026-12-07, https://youtube.com/watch?v=oC41Nhc3_gU)
 - Ancient Egypt and the Nile: why civilisation grew there (used 2026-12-08, https://youtube.com/watch?v=Rh1yB-YdhzI)
+- The Phoenician trade network (used 2026-12-09, https://youtube.com/watch?v=PTVTXcAcEec)
