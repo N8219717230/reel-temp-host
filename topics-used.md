@@ -27,3 +27,4 @@
 - The Battle of Karánsebes, Austrian army fights itself over schnapps, 1788 (used 2026-12-07)
 - The lemon juice bank robber, McArthur Wheeler, Pittsburgh 1995 (invisible-ink theory, Dunning-Kruger origin) (used 2026-12-08)
 - The BBC spaghetti harvest hoax, Panorama, Richard Dimbleby, Ticino 1957 (used 2026-12-09)
+- The Pastry War, France vs Mexico 1838, Remontel's looted bakery and 600,000 pesos (used 2026-12-10)
