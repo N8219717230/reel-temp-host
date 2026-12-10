@@ -22,3 +22,4 @@
 - The Spice Islands and the Dutch East India Company (used 2026-12-07, https://youtube.com/watch?v=oC41Nhc3_gU)
 - Ancient Egypt and the Nile: why civilisation grew there (used 2026-12-08, https://youtube.com/watch?v=Rh1yB-YdhzI)
 - The Phoenician trade network (used 2026-12-09, https://youtube.com/watch?v=PTVTXcAcEec)
+- The Roman Empire at its greatest extent, 117 CE (used 2026-12-10, https://youtube.com/watch?v=-4VzPof-jfQ)
