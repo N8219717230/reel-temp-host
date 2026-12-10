@@ -337,3 +337,18 @@ export function kundal(x, y, s = 1, glow = 0, a = 1) { ctx.save(); ctx.globalAlp
 export function arrowFly(x, y, s = 1, dir = 1, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s * dir, s);
   cut(P_rr(-150, -5, 280, 10, 4), '#6E4A30', { shadow: 0.4, edge: 2 }); cut(P_poly([[130, -20], [185, 0], [130, 20]]), '#8D8A84', { shadow: 0.4, edge: 3 }); cut(P_poly([[-150, 0], [-185, -22], [-120, 0], [-185, 22]]), '#C9772B', { shadow: 0.3, edge: 2 });
   ctx.restore(); }
+
+/** Mount Kailash: snow-capped paper peak */
+export function kailash(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  cut(P_poly([[-420, 0], [-120, -420], [0, -640], [120, -430], [430, 0]]), '#8D8A84', { shadow: 0.7, edge: 5 });
+  cut(P_poly([[-120, -420], [0, -640], [120, -430], [60, -380], [0, -440], [-50, -370]]), '#F3E9D2', { shadow: 0.3, edge: 4 });
+  cut(P_poly([[-420, 0], [-200, -250], [-60, 0]]), '#A6A39C', { shadow: 0.3, edge: 3 }); ctx.restore(); }
+/** Shiva: blue-grey robe, crescent moon, trident */
+export function shiva(x, y, h = 520, dir = 1) { prince(x, y, h, '#6E87A8', dir, 0); const s = h / 640; ctx.save(); ctx.translate(x, y); ctx.scale(s * dir, s);
+  cut(P_rr(150, -560, 14, 560, 6), '#6E4A30', { shadow: 0.4, edge: 3 }); for (const k of [-1, 0, 1]) cut(P_poly([[157 + k * 34 - 9, -560], [157 + k * 34 + 9, -560], [157 + k * 34, -660 - (k === 0 ? 40 : 0)]]), P.gold, { shadow: 0.3, edge: 3 });
+  cut(() => { ctx.beginPath(); ctx.arc(0, -620, 44, 0.5, TAU - 0.5); ctx.arc(14, -620, 34, TAU - 0.7, 0.7, true); ctx.closePath(); }, '#F3E9D2', { shadow: 0.3, edge: 3 }); ctx.restore(); }
+/** veena: long neck, two gourds, strings; rot in radians */
+export function veena(x, y, s = 1, rot = -0.35) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  cut(P_rr(-230, -14, 460, 28, 10), '#6E4A30', { shadow: 0.5, edge: 3 });
+  cut(P_circ(-250, 0, 70), '#B58A5A', { shadow: 0.6, edge: 4 }); cut(P_circ(250, 0, 55), '#B58A5A', { shadow: 0.6, edge: 4 });
+  ctx.strokeStyle = P.gold; ctx.lineWidth = 3; for (const o of [-6, 0, 6]) { ctx.beginPath(); ctx.moveTo(-230, o); ctx.lineTo(250, o); ctx.stroke(); } ctx.restore(); }

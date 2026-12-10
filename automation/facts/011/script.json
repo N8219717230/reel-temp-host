@@ -1,0 +1,28 @@
+{
+ "title": "तथ्य 11: शिव तांडव स्तोत्र और रावण",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "VedicFeed 'Ravana, King of Lanka': Ravana 'is said to have composed the hymn known as Shiva Tandava Stotram'; Shiva pushed the mountain back down trapping Ravana; Ravana an excellent Veena player",
+  "Medium (Sanatana Dharma) 'The beauty of the Shiva Tandava Stotram': 'supposedly composed by the Asura king Ravana'; Shiva pressed down with his little toe trapping Ravana under the mountain; Ravana made a veena from his hand and tendons to accompany the hymn",
+  "Outlook India 'Raavan, the consummate musician': Raavan composed the Shiv Tandav stotram; folklore on Ravanahatha (tradition)"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, शिव तांडव स्तोत्र, रावण ने रचा था?",
+   "caps": "क्या आप *जानते हैं | *शिव तांडव | *स्तोत्र | *रावण ने | *रचा था"},
+  {"text": "कहा जाता है, रावण ने, कैलाश पर्वत को, उठाने की कोशिश की।",
+   "caps": "*कहा जाता है | *रावण ने | *कैलाश पर्वत | *उठाने की | *कोशिश की"},
+  {"text": "तब शिव जी ने, अपने पैर के अंगूठे से, पर्वत को दबा दिया।",
+   "caps": "तब *शिव जी ने | अपने *पैर के | *अंगूठे से | *पर्वत को | *दबा दिया"},
+  {"text": "रावण पर्वत के नीचे, फँस गया।",
+   "caps": "*रावण | पर्वत के *नीचे | *फँस गया"},
+  {"text": "तब उसने, वीणा की धुन पर, शिव जी की स्तुति गाई।",
+   "caps": "तब *उसने | *वीणा की | *धुन पर | *शिव जी की | *स्तुति गाई"},
+  {"text": "वही स्तुति, आज शिव तांडव स्तोत्र, के नाम से जानी जाती है।",
+   "caps": "वही *स्तुति | आज *शिव तांडव | *स्तोत्र | के *नाम से | *जानी जाती है"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
