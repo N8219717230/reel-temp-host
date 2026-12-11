@@ -23,3 +23,4 @@
 - Ancient Egypt and the Nile: why civilisation grew there (used 2026-12-08, https://youtube.com/watch?v=Rh1yB-YdhzI)
 - The Phoenician trade network (used 2026-12-09, https://youtube.com/watch?v=PTVTXcAcEec)
 - The Roman Empire at its greatest extent, 117 CE (used 2026-12-10, https://youtube.com/watch?v=-4VzPof-jfQ)
+- The Partition of Africa and the Berlin Conference, 1884 (used 2026-12-11, https://youtube.com/watch?v=0CnvdOuSHG0)
