@@ -28,3 +28,4 @@
 - The lemon juice bank robber, McArthur Wheeler, Pittsburgh 1995 (invisible-ink theory, Dunning-Kruger origin) (used 2026-12-08)
 - The BBC spaghetti harvest hoax, Panorama, Richard Dimbleby, Ticino 1957 (used 2026-12-09)
 - The Pastry War, France vs Mexico 1838, Remontel's looted bakery and 600,000 pesos (used 2026-12-10)
+- The Great Hanoi Rat Massacre, French colonial rat-tail bounty and rat farms, 1902 (used 2026-12-11)
