@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 12,
+  "next_fact": 13,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -12,7 +12,8 @@
     "Kumbhakarna sleeps six months and wakes one day (tradition: Brahma's boon twisted; durations vary by source)",
     "Karna's natural kavach and kundal given to Indra disguised as a Brahmin",
     "Lakshman Rekha is not in Valmiki's Ramayana: Sita sends Lakshmana to find Rama, no line drawn; motif from later retellings/Ram Lila (tradition)",
-    "Ravana composed Shiva Tandava Stotram under Kailash, sung to veena (tradition)"
+    "Ravana composed Shiva Tandava Stotram under Kailash, sung to veena (tradition)",
+    "Valmiki's name from valmika (anthill) grown around him during penance (tradition)"
   ],
   "uploaded": [
     {
@@ -80,6 +81,12 @@
       "video_id": "jO5MaeFi7a0",
       "title": "शिव तांडव किसने रचा? | रामायण महाभारत तथ्य #shorts",
       "topic": "Ravana said to have composed Shiva Tandava Stotram while trapped under Kailash by Shiva's toe, sung to veena (tradition; VedicFeed, Medium, Outlook India)"
+    },
+    {
+      "fact": 12,
+      "video_id": "nbqGdr-ZNUU",
+      "title": "वाल्मीकि नाम कैसे पड़ा? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Valmiki's name means 'from an anthill': tradition says an anthill grew around him during long penance (Skanda/Padma Purana; Wikipedia, hindu-blog, wisdomlib)"
     }
   ]
 }

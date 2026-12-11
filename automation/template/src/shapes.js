@@ -352,3 +352,10 @@ export function veena(x, y, s = 1, rot = -0.35) { ctx.save(); ctx.translate(x, y
   cut(P_rr(-230, -14, 460, 28, 10), '#6E4A30', { shadow: 0.5, edge: 3 });
   cut(P_circ(-250, 0, 70), '#B58A5A', { shadow: 0.6, edge: 4 }); cut(P_circ(250, 0, 55), '#B58A5A', { shadow: 0.6, edge: 4 });
   ctx.strokeStyle = P.gold; ctx.lineWidth = 3; for (const o of [-6, 0, 6]) { ctx.beginPath(); ctx.moveTo(-230, o); ctx.lineTo(250, o); ctx.stroke(); } ctx.restore(); }
+
+/** termite mound (valmika), p = growth 0..1 */
+export function anthill(x, y, s = 1, p = 1) { if (p <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(s, s * (0.25 + 0.75 * p));
+  cut(P_poly([[-330, 0], [-250, -200], [-150, -330], [-70, -470], [0, -520], [70, -470], [150, -330], [250, -200], [330, 0]]), '#9C6B45', { shadow: 0.7, edge: 5 });
+  cut(P_poly([[-200, 0], [-140, -170], [-60, -330], [0, -420], [60, -330], [140, -170], [200, 0]]), '#B9855A', { shadow: 0.3, edge: 3 });
+  for (const [hx, hy] of [[-150, -90], [110, -140], [-30, -260], [170, -50]]) cut(P_circ(hx, hy, 22), '#4A3326', { shadow: 0, edge: 2 });
+  ctx.restore(); }

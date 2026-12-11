@@ -1,0 +1,28 @@
+{
+ "title": "तथ्य 12: वाल्मीकि नाम कैसे पड़ा",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Valmiki': Valmiki lit. 'from an anthill'; Skanda Purana version: ant-hills came up around his body while he meditated; revered as Adi Kavi, author of the Ramayana",
+  "hindu-blog 'Story of name of Valmiki': Padma Purana (Avanti Khanda): he was covered with anthill; rishis took him out and named him Valmiki; Valmikam means anthill",
+  "wisdomlib Apte dictionary 'Valmika': as he issued from the valmika he was called Valmiki; body covered with ant-hills (tradition, not in Ramayana text)"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, वाल्मीकि जी का नाम, कैसे पड़ा?",
+   "caps": "क्या आप *जानते हैं | *वाल्मीकि जी का | *नाम | कैसे *पड़ा"},
+  {"text": "कहा जाता है, वे बहुत वर्षों तक, तपस्या में बैठे रहे।",
+   "caps": "*कहा जाता है | वे बहुत *वर्षों तक | *तपस्या में | *बैठे रहे"},
+  {"text": "उनके चारों ओर, दीमकों ने, बाँबी बना दी।",
+   "caps": "उनके *चारों ओर | *दीमकों ने | *बाँबी | *बना दी"},
+  {"text": "बाँबी को, संस्कृत में, वाल्मीक कहते हैं।",
+   "caps": "*बाँबी को | *संस्कृत में | *वाल्मीक | *कहते हैं"},
+  {"text": "इसी कारण, वे वाल्मीकि, कहलाए।",
+   "caps": "*इसी कारण | वे *वाल्मीकि | *कहलाए"},
+  {"text": "आगे चलकर, उन्होंने रामायण की, रचना की।",
+   "caps": "आगे *चलकर | *उन्होंने | *रामायण की | *रचना की"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
