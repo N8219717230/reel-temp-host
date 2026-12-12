@@ -29,3 +29,4 @@
 - The BBC spaghetti harvest hoax, Panorama, Richard Dimbleby, Ticino 1957 (used 2026-12-09)
 - The Pastry War, France vs Mexico 1838, Remontel's looted bakery and 600,000 pesos (used 2026-12-10)
 - The Great Hanoi Rat Massacre, French colonial rat-tail bounty and rat farms, 1902 (used 2026-12-11)
+- The Stanley Cup left on a snowbank, Montreal Canadiens flat tire 1924 (plus 1905 Rideau Canal drop-kick) (used 2026-12-12)
