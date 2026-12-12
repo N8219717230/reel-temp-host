@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 13,
+  "next_fact": 14,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -13,7 +13,8 @@
     "Karna's natural kavach and kundal given to Indra disguised as a Brahmin",
     "Lakshman Rekha is not in Valmiki's Ramayana: Sita sends Lakshmana to find Rama, no line drawn; motif from later retellings/Ram Lila (tradition)",
     "Ravana composed Shiva Tandava Stotram under Kailash, sung to veena (tradition)",
-    "Valmiki's name from valmika (anthill) grown around him during penance (tradition)"
+    "Valmiki's name from valmika (anthill) grown around him during penance (tradition)",
+    "Ghatotkacha's name: ghata (pot) + utkacha (hairless head); born bald, pot-like head; son of Bhima and Hidimbi (tradition)"
   ],
   "uploaded": [
     {
@@ -87,6 +88,12 @@
       "video_id": "nbqGdr-ZNUU",
       "title": "वाल्मीकि नाम कैसे पड़ा? | रामायण महाभारत तथ्य #shorts",
       "topic": "Valmiki's name means 'from an anthill': tradition says an anthill grew around him during long penance (Skanda/Padma Purana; Wikipedia, hindu-blog, wisdomlib)"
+    },
+    {
+      "fact": 13,
+      "video_id": "GWGwiMuEoC0",
+      "title": "घटोत्कच का नाम कैसे पड़ा? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Ghatotkacha's name from ghata (pot) + utkacha (hairless head); born bald, son of Bhima and Hidimbi (Wikipedia, Hindupedia, hindu-blog; tradition)"
     }
   ]
 }

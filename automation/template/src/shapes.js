@@ -359,3 +359,26 @@ export function anthill(x, y, s = 1, p = 1) { if (p <= 0) return; ctx.save(); ct
   cut(P_poly([[-200, 0], [-140, -170], [-60, -330], [0, -420], [60, -330], [140, -170], [200, 0]]), '#B9855A', { shadow: 0.3, edge: 3 });
   for (const [hx, hy] of [[-150, -90], [110, -140], [-30, -260], [170, -50]]) cut(P_circ(hx, hy, 22), '#4A3326', { shadow: 0, edge: 2 });
   ctx.restore(); }
+export function ghada(x, y, s = 1, glow = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (glow) { const g = ctx.createRadialGradient(0, -170, 20, 0, -170, 330); g.addColorStop(0, 'rgba(255,224,140,' + (0.55 * glow) + ')'); g.addColorStop(1, 'rgba(255,224,140,0)'); ctx.fillStyle = g; ctx.fillRect(-340, -520, 680, 680); }
+  cut(() => { ctx.beginPath(); ctx.moveTo(-70, -330); ctx.lineTo(70, -330); ctx.lineTo(80, -285); ctx.bezierCurveTo(230, -250, 250, -40, 150, -10); ctx.lineTo(-150, -10); ctx.bezierCurveTo(-250, -40, -230, -250, -80, -285); ctx.closePath(); }, '#B8643A', { shadow: 0.7, edge: 5 });
+  cut(P_rr(-96, -352, 192, 34, 14), '#9C4F2C', { shadow: 0.4, edge: 4 });
+  cut(P_rr(-190, -205, 380, 26, 10), '#E8C06A', { shadow: 0.3, edge: 3 });
+  for (const k of [-1, 0, 1]) cut(P_circ(k * 90, -120, 18), '#E8C06A', { shadow: 0.2, edge: 2 });
+  ctx.restore(); }
+export function bigHead(x, y, s = 1, glow = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  if (glow) { const g = ctx.createRadialGradient(0, -150, 20, 0, -150, 340); g.addColorStop(0, 'rgba(255,224,140,' + (0.5 * glow) + ')'); g.addColorStop(1, 'rgba(255,224,140,0)'); ctx.fillStyle = g; ctx.fillRect(-360, -500, 720, 700); }
+  cut(P_rr(-70, -40, 140, 130, 30), P.skin, { shadow: 0.5, edge: 4 });
+  for (const k of [-1, 1]) cut(P_circ(k * 190, -150, 36), P.skin, { shadow: 0.4, edge: 4 });
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, -170, 190, 210, 0, 0, TAU); }, P.skin, { shadow: 0.7, edge: 5 });
+  cut(() => { ctx.beginPath(); ctx.ellipse(-70, -250, 50, 80, -0.5, 0, TAU); }, '#F6DDB6', { shadow: 0, edge: 0 });
+  for (const k of [-1, 1]) { cut(P_circ(k * 72, -150, 17), '#2A1E1A', { shadow: 0, edge: 2 }); cut(P_rr(k * 72 - 38, -196, 76, 12, 5), '#2A1E1A', { shadow: 0, edge: 0 }); }
+  cut(P_rr(-40, -70, 80, 12, 6), '#9A4B3A', { shadow: 0, edge: 0 });
+  ctx.restore(); }
+export function bhimaFig(x, y, h, dir = 1) { prince(x, y, h, '#8A4A32', dir, 0); }
+export function hidimbiFig(x, y, h, dir = 1) { prince(x, y, h, '#3F6B52', dir, 0); }
+export function ghatFig(x, y, h, dir = 1, bob = 0) { const s = h / 640; ctx.save(); ctx.translate(x, y - bob); ctx.scale(s * dir, s);
+  cut(P_poly([[-70, -400], [70, -400], [120, 0], [-120, 0]]), '#4B4A6E'); rr(-100, -170, 200, 20, 6); ctx.fillStyle = P.gold; ctx.fill();
+  for (const k of [-1, 1]) cut(P_rr(k * 80 - 18, -390, 36, 200, 16), '#4B4A6E', { shadow: 0.4, edge: 4 });
+  cut(P_circ(0, -470, 70), P.skin);
+  ctx.restore(); }

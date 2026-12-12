@@ -1,0 +1,28 @@
+{
+ "title": "तथ्य 13: घटोत्कच का नाम कैसे पड़ा",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Ghatotkacha': son of Bhima and Hidimbi; name from bald (utkacha) head shaped like a ghata/pot",
+  "Hindupedia 'Ghatotkaca' (Swami Harshananda): 'one whose head is hairless like that of a ghata or pot'; born absolutely bald; son of Bhima and Hidimba",
+  "hindu-blog 'Symbolism in name of Ghatotkacha': ghata = pot, kacha = hair; born bald, name means one whose head is like a pot"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, घटोत्कच का नाम, कैसे पड़ा?",
+   "caps": "क्या आप *जानते हैं | *घटोत्कच का | *नाम | कैसे *पड़ा"},
+  {"text": "वे भीम और हिडिम्बा के, पुत्र थे।",
+   "caps": "वे *भीम और | *हिडिम्बा के | *पुत्र थे"},
+  {"text": "कहा जाता है, वे बिना बालों के, पैदा हुए थे।",
+   "caps": "*कहा जाता है | वे *बिना बालों के | *पैदा | हुए *थे"},
+  {"text": "संस्कृत में घट, यानी घड़ा।",
+   "caps": "*संस्कृत में | *घट | यानी *घड़ा"},
+  {"text": "और उत्कच, यानी बाल रहित सिर।",
+   "caps": "और *उत्कच | यानी *बाल रहित | *सिर"},
+  {"text": "घड़े जैसा सिर, इसी कारण, नाम घटोत्कच पड़ा।",
+   "caps": "*घड़े जैसा | *सिर | इसी *कारण | नाम *घटोत्कच | *पड़ा"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
