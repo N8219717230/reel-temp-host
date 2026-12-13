@@ -25,3 +25,4 @@
 - The Roman Empire at its greatest extent, 117 CE (used 2026-12-10, https://youtube.com/watch?v=-4VzPof-jfQ)
 - The Partition of Africa and the Berlin Conference, 1884 (used 2026-12-11, https://youtube.com/watch?v=0CnvdOuSHG0)
 - Mansa Musa's pilgrimage to Mecca, 1324 (used 2026-12-12, https://youtube.com/watch?v=tbQnI7tjs2k)
+- The Transatlantic telegraph cable, 1858-1866 (used 2026-12-13, https://youtube.com/watch?v=DgFvSpkmGoc)
