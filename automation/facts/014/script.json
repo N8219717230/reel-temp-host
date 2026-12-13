@@ -1,0 +1,27 @@
+{
+ "title": "तथ्य 14: हनुमान पूरा पर्वत क्यों उठा लाए",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Valmiki Ramayana Yuddha Kanda sarga 74 (sanskritdocuments.org prose, K.M.K. Murthy): Jambavan sends Hanuman to the Himalayas for herbs (Mrita Sanjivani, Vishalyakarani, Suvarnakarani, Sandhani) on Mount Rishabha; on knowing someone sought them the herbs disappeared from his view, so he uprooted the mountain peak; Rama, Lakshmana and the monkey warriors were healed",
+  "Wikipedia 'Sanjivani (Hinduism)': Hanuman lifts the entire mountain and carries it to Lakshmana, who is revived (Kamba Ramayanam version says he could not identify the herb)"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, हनुमान पूरा पर्वत, क्यों उठा लाए?",
+   "caps": "क्या आप *जानते हैं | *हनुमान पूरा | *पर्वत | क्यों *उठा लाए"},
+  {"text": "युद्ध में, लक्ष्मण घायल हो गए थे।",
+   "caps": "*युद्ध में | *लक्ष्मण | *घायल | हो गए *थे"},
+  {"text": "जांबवान ने हनुमान को, हिमालय भेजा।",
+   "caps": "*जांबवान ने | *हनुमान को | *हिमालय | *भेजा"},
+  {"text": "वाल्मीकि रामायण के अनुसार, हनुमान के पहुँचते ही, औषधियाँ अदृश्य हो गईं।",
+   "caps": "*वाल्मीकि रामायण | के *अनुसार | हनुमान के *पहुँचते | *औषधियाँ | *अदृश्य | हो गईं"},
+  {"text": "तब उन्होंने, पूरा पर्वत शिखर, उखाड़ लिया।",
+   "caps": "तब *उन्होंने | *पूरा पर्वत | *शिखर | *उखाड़ लिया"},
+  {"text": "उसकी सुगंध से, लक्ष्मण और वानर, स्वस्थ हो गए।",
+   "caps": "उसकी *सुगंध से | *लक्ष्मण | और *वानर | *स्वस्थ | हो गए"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
