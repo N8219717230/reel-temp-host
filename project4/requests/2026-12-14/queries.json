@@ -1,8 +1,6 @@
 {"per": 4, "queries": [
-{"id": "luebeck", "q": "Lübeck Holstentor"},
-{"id": "cog", "q": "Bremen Cog medieval ship"},
-{"id": "bergen", "q": "Bryggen Bergen wharf"},
-{"id": "steelyard", "q": "Hanseatic League Steelyard London"},
-{"id": "stralsund", "q": "Stralsund old town Hanseatic"},
-{"id": "luebeckhall", "q": "Lübeck Hanseatic town hall"}
+{"id": "holstentor", "q": "Holstentor"},
+{"id": "cog", "q": "Hanse cog Bremer Kogge"},
+{"id": "stralsund", "q": "Stralsund Rathaus"},
+{"id": "luebeck", "q": "Lübeck Marienkirche old town"}
 ]}
