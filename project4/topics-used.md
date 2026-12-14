@@ -26,3 +26,4 @@
 - The Partition of Africa and the Berlin Conference, 1884 (used 2026-12-11, https://youtube.com/watch?v=0CnvdOuSHG0)
 - Mansa Musa's pilgrimage to Mecca, 1324 (used 2026-12-12, https://youtube.com/watch?v=tbQnI7tjs2k)
 - The Transatlantic telegraph cable, 1858-1866 (used 2026-12-13, https://youtube.com/watch?v=DgFvSpkmGoc)
+- The Hanseatic League (used 2026-12-14, https://youtube.com/watch?v=bpcEjtFtipY)
