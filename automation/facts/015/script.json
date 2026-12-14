@@ -1,0 +1,27 @@
+{
+ "title": "तथ्य 15: सात चिरंजीवी कौन हैं",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Chiranjivi': seven (sometimes eight) chiranjivis in Hindu tradition: Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama",
+  "Shloka 'Ashwatthama Balirvyaso Hanumanscha Vibhishanah, Kripah Parashuramascha saptaite chiranjivinah' (shlokam.org); gktoday.in 'Seven Chiranjivis'. Belief/tradition, so said as 'कहा जाता है'"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, हिंदू परंपरा में, सात चिरंजीवी कौन हैं?",
+   "caps": "क्या आप *जानते हैं | हिंदू *परंपरा में | *सात | *चिरंजीवी कौन हैं"},
+  {"text": "चिरंजीवी यानी, जो अमर माने जाते हैं।",
+   "caps": "*चिरंजीवी यानी | जो *अमर | *माने जाते हैं"},
+  {"text": "इनमें अश्वत्थामा, राजा बलि, और महर्षि व्यास हैं।",
+   "caps": "इनमें *अश्वत्थामा | राजा *बलि | और *महर्षि व्यास | *हैं"},
+  {"text": "हनुमान, विभीषण, कृपाचार्य, और परशुराम भी हैं।",
+   "caps": "*हनुमान | *विभीषण | *कृपाचार्य | और *परशुराम भी हैं"},
+  {"text": "एक श्लोक में, इन सातों के नाम आते हैं।",
+   "caps": "एक *श्लोक में | इन *सातों के | *नाम आते हैं"},
+  {"text": "कहा जाता है, कि वे आज भी, धरती पर हैं।",
+   "caps": "*कहा जाता है | कि वे *आज भी | *धरती पर हैं"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

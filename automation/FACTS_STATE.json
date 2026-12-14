@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 15,
+  "next_fact": 16,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -15,7 +15,8 @@
     "Ravana composed Shiva Tandava Stotram under Kailash, sung to veena (tradition)",
     "Valmiki's name from valmika (anthill) grown around him during penance (tradition)",
     "Ghatotkacha's name: ghata (pot) + utkacha (hairless head); born bald, pot-like head; son of Bhima and Hidimbi (tradition)",
-    "Hanuman lifted the whole Sanjeevani mountain peak (Valmiki Yuddha Kanda 74: herbs vanished from view; Lakshmana healed)"
+    "Hanuman lifted the whole Sanjeevani mountain peak (Valmiki Yuddha Kanda 74: herbs vanished from view; Lakshmana healed)",
+    "Seven Chiranjivis (immortals): Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama (tradition)"
   ],
   "uploaded": [
     {
@@ -101,6 +102,12 @@
       "video_id": "C32Hoilr078",
       "title": "हनुमान पूरा पर्वत क्यों लाए? | रामायण महाभारत तथ्य #shorts",
       "topic": "Hanuman lifted the whole Sanjeevani mountain peak: in Valmiki Yuddha Kanda 74 the herbs vanished from his view so he uprooted the peak; Lakshmana and vanaras healed (Valmiki via sanskritdocuments, Wikipedia Sanjivani)"
+    },
+    {
+      "fact": 15,
+      "video_id": "1PQzI9_vIbw",
+      "title": "सात चिरंजीवी कौन हैं? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Seven Chiranjivis (Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama) said to be immortal (tradition; Wikipedia Chiranjivi, shlokam.org shloka, gktoday)"
     }
   ]
 }
