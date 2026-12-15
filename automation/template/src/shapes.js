@@ -382,3 +382,26 @@ export function ghatFig(x, y, h, dir = 1, bob = 0) { const s = h / 640; ctx.save
   for (const k of [-1, 1]) cut(P_rr(k * 80 - 18, -390, 36, 200, 16), '#4B4A6E', { shadow: 0.4, edge: 4 });
   cut(P_circ(0, -470, 70), P.skin);
   ctx.restore(); }
+
+/** Halahala: dark green-black poison cloud, centred (x,y) */
+export function halahala(x, y, s = 1, t = 0, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s, s);
+  const bl = [[-120, 20, 90], [0, -40, 120], [130, 10, 95], [-40, 70, 80], [70, 70, 75], [-170, -50, 55], [180, -40, 55]];
+  bl.forEach(([dx, dy, r], i) => cut(P_circ(dx + Math.sin(t * 2 + i) * 8, dy + Math.cos(t * 2.3 + i) * 8, r), i % 2 ? '#2E4A3A' : '#1F3B30', { shadow: 0.6, edge: 4 }));
+  ctx.restore(); }
+/** crescent moon, gold */
+export function crescent(x, y, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(() => { ctx.beginPath(); ctx.arc(0, 0, 40, 0.5, TAU - 0.5); ctx.arc(14, 0, 32, TAU - 0.9, 0.9, true); ctx.closePath(); }, '#F2C14E', { shadow: 0.4, edge: 3 }); ctx.restore(); }
+/** trident (trishul) */
+export function trishul(x, y, h = 600, s = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); cut(P_rr(-8, -h, 16, h, 5), '#6E4A30', { shadow: 0.5, edge: 3 });
+  cut(P_poly([[-50, -h + 10], [-50, -h - 90], [-36, -h - 40], [-8, -h - 40], [-8, -h + 10]]), '#C9A24B', { shadow: 0.4, edge: 3 }); cut(P_poly([[8, -h + 10], [8, -h - 40], [36, -h - 40], [50, -h - 90], [50, -h + 10]]), '#C9A24B', { shadow: 0.4, edge: 3 });
+  cut(P_poly([[-12, -h - 30], [0, -h - 140], [12, -h - 30]]), '#C9A24B', { shadow: 0.4, edge: 3 }); ctx.restore(); }
+/** Shiva: pale ash body, dark matted hair with gold crescent, throat patch blue by `blue` (0..1) */
+export function shivaNeel(x, y, h = 540, dir = 1, blue = 0, a = 1) { const s = h / 640; ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.scale(s * dir, s);
+  cut(P_poly([[-70, -470], [70, -470], [110, 0], [-110, 0]]), '#E4E6EE'); cut(P_rr(-110, -120, 220, 70, 8), '#B9895A', { shadow: 0.3, edge: 3 });
+  for (const k of [-1, 1]) cut(P_rr(k * 80 - 16, -450, 32, 200, 16), '#E4E6EE', { shadow: 0.4, edge: 4 });
+  cut(P_circ(0, -540, 66), P.skin); cut(P_rr(-24, -498, 48, 44, 12), blue > 0 ? '#3A64B4' : P.skin, { shadow: 0, edge: 0 });
+  if (blue > 0) { ctx.save(); ctx.globalAlpha = blue; cut(P_rr(-28, -500, 56, 50, 14), '#2F56AA', { shadow: 0.2, edge: 3 }); ctx.restore(); }
+  cut(() => { ctx.beginPath(); ctx.arc(0, -552, 78, Math.PI, TAU); ctx.lineTo(74, -470); ctx.lineTo(-74, -470); ctx.closePath(); }, '#2A2A36', { shadow: 0.4, edge: 4 });
+  cut(P_circ(0, -540, 62), P.skin); cut(P_rr(-24, -498, 48, 44, 12), P.skin, { shadow: 0, edge: 0 });
+  if (blue > 0) { ctx.save(); ctx.globalAlpha = blue; cut(P_rr(-26, -496, 52, 40, 14), '#2F56AA', { shadow: 0.2, edge: 3 }); ctx.restore(); }
+  cut(() => { ctx.beginPath(); ctx.arc(0, -560, 76, Math.PI, TAU); ctx.closePath(); }, '#2A2A36', { shadow: 0.3, edge: 3 });
+  crescent(-4, -640, 1.0); ctx.restore(); }

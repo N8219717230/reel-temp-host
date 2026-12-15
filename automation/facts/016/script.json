@@ -1,0 +1,27 @@
+{
+ "title": "तथ्य 16: शिव जी नीलकंठ क्यों",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Halahala' and 'Nilakanta (Hinduism)': during Samudra Manthan the Halahala poison arose; Shiva drank it and held it in his throat, which turned blue (Bhagavata/Vishnu/Shiva Purana tradition)",
+  "hindu-blog, Zee News 'Why Lord Shiva is called Neelkantha': same account. Said as 'कहा जाता है' since it is tradition"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, शिव जी को नीलकंठ क्यों कहते हैं?",
+   "caps": "क्या आप *जानते हैं | शिव जी को | *नीलकंठ | क्यों *कहते हैं"},
+  {"text": "समुद्र मंथन में, हलाहल नाम का विष निकला।",
+   "caps": "*समुद्र मंथन में | *हलाहल | नाम का *विष | *निकला"},
+  {"text": "उसकी तपिश से, सारा संसार घबरा उठा।",
+   "caps": "उसकी *तपिश से | सारा *संसार | *घबरा उठा"},
+  {"text": "तब शिव जी ने, वह विष पी लिया।",
+   "caps": "तब *शिव जी ने | वह *विष | *पी लिया"},
+  {"text": "कहा जाता है, कि उन्होंने उसे, कंठ में रोक लिया।",
+   "caps": "*कहा जाता है | कि *उन्होंने उसे | *कंठ में | *रोक लिया"},
+  {"text": "इसी से उनका कंठ, नीला हो गया।",
+   "caps": "इसी से *उनका कंठ | *नीला | *हो गया"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

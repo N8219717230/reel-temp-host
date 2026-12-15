@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 16,
+  "next_fact": 17,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -16,7 +16,8 @@
     "Valmiki's name from valmika (anthill) grown around him during penance (tradition)",
     "Ghatotkacha's name: ghata (pot) + utkacha (hairless head); born bald, pot-like head; son of Bhima and Hidimbi (tradition)",
     "Hanuman lifted the whole Sanjeevani mountain peak (Valmiki Yuddha Kanda 74: herbs vanished from view; Lakshmana healed)",
-    "Seven Chiranjivis (immortals): Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama (tradition)"
+    "Seven Chiranjivis (immortals): Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama (tradition)",
+    "Shiva Neelkantha: drank Halahala poison from Samudra Manthan, held it in throat which turned blue (tradition)"
   ],
   "uploaded": [
     {
@@ -108,6 +109,12 @@
       "video_id": "1PQzI9_vIbw",
       "title": "सात चिरंजीवी कौन हैं? | रामायण महाभारत तथ्य #shorts",
       "topic": "Seven Chiranjivis (Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama) said to be immortal (tradition; Wikipedia Chiranjivi, shlokam.org shloka, gktoday)"
+    },
+    {
+      "fact": 16,
+      "video_id": "JdR_cG6DN70",
+      "title": "शिव जी नीलकंठ क्यों कहलाए? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Shiva called Neelkantha: Halahala poison from Samudra Manthan, held in his throat which turned blue (Puranic tradition; Wikipedia Halahala/Nilakanta, hindu-blog, Zee News)"
     }
   ]
 }
