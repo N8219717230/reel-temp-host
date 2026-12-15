@@ -27,3 +27,4 @@
 - Mansa Musa's pilgrimage to Mecca, 1324 (used 2026-12-12, https://youtube.com/watch?v=tbQnI7tjs2k)
 - The Transatlantic telegraph cable, 1858-1866 (used 2026-12-13, https://youtube.com/watch?v=DgFvSpkmGoc)
 - The Hanseatic League (used 2026-12-14, https://youtube.com/watch?v=bpcEjtFtipY)
+- The Dust Bowl, 1930s (used 2026-12-15, https://youtube.com/watch?v=bTPGgloiWb0)
