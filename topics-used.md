@@ -32,3 +32,4 @@
 - The Stanley Cup left on a snowbank, Montreal Canadiens flat tire 1924 (plus 1905 Rideau Canal drop-kick) (used 2026-12-12)
 - The Toledo War, Ohio vs Michigan 1835, one penknife injury and Michigan's Upper Peninsula consolation prize (used 2026-12-13)
 - The Bathtub Hoax, H.L. Mencken's fake bathtub history, Evening Mail 1917 (used 2026-12-14)
+- Wrong Way Corrigan, Brooklyn to Dublin "by compass error", 1938 (used 2026-12-15)
