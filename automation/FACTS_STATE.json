@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 17,
+  "next_fact": 18,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -17,7 +17,8 @@
     "Ghatotkacha's name: ghata (pot) + utkacha (hairless head); born bald, pot-like head; son of Bhima and Hidimbi (tradition)",
     "Hanuman lifted the whole Sanjeevani mountain peak (Valmiki Yuddha Kanda 74: herbs vanished from view; Lakshmana healed)",
     "Seven Chiranjivis (immortals): Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama (tradition)",
-    "Shiva Neelkantha: drank Halahala poison from Samudra Manthan, held it in throat which turned blue (tradition)"
+    "Shiva Neelkantha: drank Halahala poison from Samudra Manthan, held it in throat which turned blue (tradition)",
+    "Pushpak Vimana: Vishwakarma made, Brahma gave Kubera, Ravana took, Rama returned to Kubera (tradition)"
   ],
   "uploaded": [
     {
@@ -115,6 +116,12 @@
       "video_id": "JdR_cG6DN70",
       "title": "शिव जी नीलकंठ क्यों कहलाए? | रामायण महाभारत तथ्य #shorts",
       "topic": "Shiva called Neelkantha: Halahala poison from Samudra Manthan, held in his throat which turned blue (Puranic tradition; Wikipedia Halahala/Nilakanta, hindu-blog, Zee News)"
+    },
+    {
+      "fact": 17,
+      "video_id": "r3PUQIOc7Xs",
+      "title": "रावण का विमान किसका था? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Pushpak Vimana: made by Vishwakarma, Brahma gave it to Kubera, Ravana took it by force, Rama said to have returned it to Kubera (Valmiki Yuddha Kanda 121; Puranic Encyclopaedia/wisdomlib; tradition)"
     }
   ]
 }

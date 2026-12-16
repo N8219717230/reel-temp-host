@@ -1,0 +1,25 @@
+{
+ "title": "तथ्य 17: पुष्पक विमान किसका था",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Valmiki Ramayana Yuddha Kanda sarga 121 (sanskritdocuments): Vibhishana says the car was built by Vishvakarma and robbed by Ravana after conquering Kubera; it travels everywhere at will",
+  "Puranic Encyclopaedia 'Story of Puspaka' (wisdomlib): Vishvakarma made it, Brahma gave it to Kubera, Ravana took it by force, later Rama sent it back to Kubera (Uttara Ramayana tradition). Said as 'कहा जाता है'"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, रावण का उड़ने वाला विमान, असल में किसका था?",
+   "caps": "क्या आप *जानते हैं | रावण का | *उड़ने वाला *विमान | असल में *किसका था"},
+  {"text": "पुष्पक विमान, विश्वकर्मा ने बनाया था।",
+   "caps": "*पुष्पक विमान | *विश्वकर्मा ने | *बनाया था"},
+  {"text": "ब्रह्मा जी ने, उसे कुबेर को दिया।",
+   "caps": "*ब्रह्मा जी ने | उसे *कुबेर को | *दिया"},
+  {"text": "फिर रावण ने, उसे कुबेर से छीन लिया।",
+   "caps": "फिर *रावण ने | उसे *कुबेर से | *छीन लिया"},
+  {"text": "कहा जाता है, कि राम ने, उसे कुबेर को लौटा दिया।",
+   "caps": "*कहा जाता है | कि *राम ने | उसे *कुबेर को | *लौटा दिया"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
