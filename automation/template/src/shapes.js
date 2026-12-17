@@ -405,3 +405,13 @@ export function shivaNeel(x, y, h = 540, dir = 1, blue = 0, a = 1) { const s = h
   if (blue > 0) { ctx.save(); ctx.globalAlpha = blue; cut(P_rr(-26, -496, 52, 40, 14), '#2F56AA', { shadow: 0.2, edge: 3 }); ctx.restore(); }
   cut(() => { ctx.beginPath(); ctx.arc(0, -560, 76, Math.PI, TAU); ctx.closePath(); }, '#2A2A36', { shadow: 0.3, edge: 3 });
   crescent(-4, -640, 1.0); ctx.restore(); }
+
+// Fact 18: chakravyuha (concentric paper rings with offset gates), womb glow, zzz
+export function chakra(x, y, s = 1, rot = 0, a = 1) { ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  const cols = ['#6E4A30', '#8A6A3F', '#B58A5A', '#C9A227', '#8A6A3F', '#B58A5A'];
+  for (let i = 0; i < 6; i++) { const r = 330 - i * 52; cut(() => { ctx.beginPath(); ctx.arc(0, 0, r, 0, TAU); }, cols[i], { shadow: 0.6, edge: 4 }); }
+  for (let i = 0; i < 6; i++) { const r = 330 - i * 52, g = i * 1.1; ctx.save(); ctx.rotate(g); cut(P_rr(-24, -r - 4, 48, 56, 4), '#EFE3C4', { shadow: 0.2, edge: 3 }); ctx.restore(); }
+  cut(P_circ(0, 0, 40), P.gold, { shadow: 0.5, edge: 4 }); ctx.restore(); }
+export function womb(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const g = ctx.createRadialGradient(0, 0, 10, 0, 0, 150); g.addColorStop(0, 'rgba(242,193,78,0.8)'); g.addColorStop(1, 'rgba(242,193,78,0)'); ctx.fillStyle = g; ctx.fillRect(-160, -160, 320, 320);
+  cut(P_circ(0, 0, 70), '#F3E9D2', { shadow: 0.5, edge: 4 }); cut(P_circ(0, -14, 22), '#C98F68', { shadow: 0.3, edge: 3 }); cut(() => { ctx.beginPath(); ctx.ellipse(0, 22, 24, 30, 0, 0, TAU); }, '#E07A1F', { shadow: 0.3, edge: 3 }); ctx.restore(); }
+export function zzz(x, y, t, s = 1) { for (let i = 0; i < 3; i++) { const p = ((t * 0.6 + i / 3) % 1); ctx.save(); ctx.globalAlpha = Math.sin(p * Math.PI); ctx.fillStyle = '#F3E9D2'; ctx.font = `bold ${(46 + i * 14) * s}px sans-serif`; ctx.fillText('Z', x + i * 50 * s + p * 30, y - p * 160 * s); ctx.restore(); } }

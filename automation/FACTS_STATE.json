@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 18,
+  "next_fact": 19,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -18,7 +18,8 @@
     "Hanuman lifted the whole Sanjeevani mountain peak (Valmiki Yuddha Kanda 74: herbs vanished from view; Lakshmana healed)",
     "Seven Chiranjivis (immortals): Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama (tradition)",
     "Shiva Neelkantha: drank Halahala poison from Samudra Manthan, held it in throat which turned blue (tradition)",
-    "Pushpak Vimana: Vishwakarma made, Brahma gave Kubera, Ravana took, Rama returned to Kubera (tradition)"
+    "Pushpak Vimana: Vishwakarma made, Brahma gave Kubera, Ravana took, Rama returned to Kubera (tradition)",
+    "Abhimanyu heard chakravyuha entry in the womb, not exit (tradition: Subhadra fell asleep)"
   ],
   "uploaded": [
     {
@@ -122,6 +123,12 @@
       "video_id": "r3PUQIOc7Xs",
       "title": "रावण का विमान किसका था? | रामायण महाभारत तथ्य #shorts",
       "topic": "Pushpak Vimana: made by Vishwakarma, Brahma gave it to Kubera, Ravana took it by force, Rama said to have returned it to Kubera (Valmiki Yuddha Kanda 121; Puranic Encyclopaedia/wisdomlib; tradition)"
+    },
+    {
+      "fact": 18,
+      "video_id": "Pf7xGO3GI8Y",
+      "title": "अभिमन्यु ने गर्भ में क्या सुना? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Abhimanyu said to have heard the chakravyuha secret in Subhadra's womb; Subhadra fell asleep so he learned entry but not exit (tradition; Wikipedia 'Abhimanyu' calls it later folklore, Hindupedia)"
     }
   ]
 }

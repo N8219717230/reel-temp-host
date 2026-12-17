@@ -1,0 +1,25 @@
+{
+ "title": "तथ्य 18: अभिमन्यु और चक्रव्यूह",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Abhimanyu': later folklore says Abhimanyu learned the chakravyuha from Arjuna while in the womb but could not hear how to exit",
+  "Hindupedia 'Abhimanyu (Mahabharata)': Arjuna told Subhadra the formation secrets, Subhadra fell asleep, Abhimanyu heard only how to enter. Presented as 'कहा जाता है' (tradition)"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, अभिमन्यु ने चक्रव्यूह, माँ के गर्भ में ही सुना था?",
+   "caps": "क्या आप *जानते हैं | अभिमन्यु ने | *चक्रव्यूह | माँ के *गर्भ में | ही *सुना था"},
+  {"text": "कहा जाता है, अर्जुन ने सुभद्रा को, चक्रव्यूह का रहस्य बताया।",
+   "caps": "*कहा जाता है | अर्जुन ने | *सुभद्रा को | चक्रव्यूह का *रहस्य | *बताया"},
+  {"text": "गर्भ में पल रहे अभिमन्यु ने, वह सब सुन लिया।",
+   "caps": "*गर्भ में | पल रहे *अभिमन्यु ने | वह सब *सुन लिया"},
+  {"text": "लेकिन कथा पूरी होने से पहले, सुभद्रा सो गईं।",
+   "caps": "*लेकिन | कथा पूरी *होने से पहले | *सुभद्रा | *सो गईं"},
+  {"text": "इसलिए अभिमन्यु, अंदर जाना सीख गए, पर बाहर निकलना नहीं।",
+   "caps": "इसलिए *अभिमन्यु | *अंदर जाना | *सीख गए | पर *बाहर निकलना | *नहीं"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}
