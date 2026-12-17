@@ -1,7 +1,6 @@
-{"per": 4, "queries": [
-{"id":"columbus","q":"Landing of Columbus Vanderlyn Rotunda"},
-{"id":"potato","q":"potato tubers"},
-{"id":"maize","q":"Zea mays maize ears"},
-{"id":"horse","q":"Comanche horse rider Catlin"},
-{"id":"sugar","q":"sugar mill plantation 17th century engraving"},
-{"id":"smallpox","q":"Florentine Codex smallpox Aztec"}]}
+{"per": 3, "queries": [
+{"id":"potato","q":"Solanum tuberosum potatoes"},
+{"id":"maize","q":"corn field maize"},
+{"id":"horse","q":"Native American on horseback"},
+{"id":"sugar","q":"sugarcane plantation"},
+{"id":"smallpox","q":"Aztec smallpox victims"}]}
