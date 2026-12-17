@@ -1,7 +1,7 @@
 {"per": 4, "queries": [
-{"id":"columbus","q":"Landing of Columbus 1492 painting"},
-{"id":"potato","q":"potato field harvest Andes"},
-{"id":"maize","q":"maize corn cobs"},
-{"id":"horse","q":"horse Great Plains Native American painting"},
-{"id":"smallpox","q":"Florentine Codex smallpox Aztec"},
-{"id":"wheat","q":"wheat field harvest"}]}
+{"id":"columbus","q":"Landing of Columbus Vanderlyn Rotunda"},
+{"id":"potato","q":"potato tubers"},
+{"id":"maize","q":"Zea mays maize ears"},
+{"id":"horse","q":"Comanche horse rider Catlin"},
+{"id":"sugar","q":"sugar mill plantation 17th century engraving"},
+{"id":"smallpox","q":"Florentine Codex smallpox Aztec"}]}
