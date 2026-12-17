@@ -34,3 +34,4 @@
 - The Bathtub Hoax, H.L. Mencken's fake bathtub history, Evening Mail 1917 (used 2026-12-14)
 - Wrong Way Corrigan, Brooklyn to Dublin "by compass error", 1938 (used 2026-12-15)
 - The Pepsi Points Harrier jet, John Leonard's $700,008.50 check and Leonard v. PepsiCo, 1996-1999 (used 2026-12-16)
+- The theft of the Mona Lisa, Vincenzo Peruggia, Louvre 1911 (used 2026-12-17)
