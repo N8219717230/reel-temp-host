@@ -1,5 +1,61 @@
 [
  {
+  "file": "columbus_1.jpg",
+  "query_id": "columbus",
+  "title": "File:Flickr - USCapitol - Landing of Columbus (1).jpg",
+  "artist": "USCapitol",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_Landing_of_Columbus_(1).jpg",
+  "size": [
+   1920,
+   1262
+  ],
+  "description": "John Vanderlyn\nOil on canvas, 12' x 18'\n1846; placed 1847\nRotunda\nU.S. Capitol\nIn this painting, Christopher Columbus and members of his crew are shown on a beach in the West Indies, the first landfal"
+ },
+ {
+  "file": "columbus_2.jpg",
+  "query_id": "columbus",
+  "title": "File:Key for Landing of Columbus (21687608934).png",
+  "artist": "USCapitol from Washington, D.C., United States of America",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Key_for_Landing_of_Columbus_(21687608934).png",
+  "size": [
+   1920,
+   1221
+  ],
+  "description": "John Vanderlyn\nOil on canvas, 12' x 18'\n1846; placed 1847\nRotunda\nU.S. Capitol\nIn this painting, Christopher Columbus and members of his crew are shown on a beach in the West Indies, the first landfal"
+ },
+ {
+  "file": "columbus_3.jpg",
+  "query_id": "columbus",
+  "title": "File:Bush Rotunda.jpg",
+  "artist": "Dana Barciniak",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bush_Rotunda.jpg",
+  "size": [
+   1920,
+   1097
+  ],
+  "description": "George H. W. Bush lies in state in the rotunda of the Capitol"
+ },
+ {
+  "file": "columbus_4.jpg",
+  "query_id": "columbus",
+  "title": "File:Bush Rotunda.png",
+  "artist": "Dana Barciniak",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Bush_Rotunda.png",
+  "size": [
+   1920,
+   1097
+  ],
+  "description": "George H. W. Bush lies in state in the rotunda of the Capitol"
+ },
+ {
   "file": "smallpox_1.jpg",
   "query_id": "smallpox",
   "title": "File:Aztec smallpox victims.jpg",
@@ -12,61 +68,5 @@
    900
   ],
   "description": "16th century Aztec drawing of smallpox victims"
- },
- {
-  "file": "wheat_1.jpg",
-  "query_id": "wheat",
-  "title": "File:Woman harvesting wheat, Raisen district, Madhya Pradesh, India ggia version.jpg",
-  "artist": "Yann Forget",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Woman_harvesting_wheat,_Raisen_district,_Madhya_Pradesh,_India_ggia_version.jpg",
-  "size": [
-   1920,
-   1344
-  ],
-  "description": "Woman harvesting wheat, Raisen district, Madhya Pradesh, India."
- },
- {
-  "file": "wheat_2.jpg",
-  "query_id": "wheat",
-  "title": "File:The combine Claas Lexion 584 in the wheat harvest.jpg",
-  "artist": "Michael G\u00e4bler",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:The_combine_Claas_Lexion_584_in_the_wheat_harvest.jpg",
-  "size": [
-   1920,
-   1255
-  ],
-  "description": "The combine Claas Lexion 584 06833 in the wheat harvest near Eldagsen in Germany. Claas Lexion 584 threshing the wheat. Then he crushes the chaff and blows it across the field."
- },
- {
-  "file": "wheat_3.jpg",
-  "query_id": "wheat",
-  "title": "File:Unload wheat by the combine Claas Lexion 584.jpg",
-  "artist": "Michael G\u00e4bler",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Unload_wheat_by_the_combine_Claas_Lexion_584.jpg",
-  "size": [
-   1920,
-   848
-  ],
-  "description": "The wheat harvest near Eldagsen in Germany. The combine Claas Lexion 584 06833 mows, threshes, shreddes the chaff and blows it across the field. In the meantime he loads the threshed wheat at full spe"
- },
- {
-  "file": "wheat_4.jpg",
-  "query_id": "wheat",
-  "title": "File:Wheat harvest, Raisen district, Madhya Pradesh, India.jpg",
-  "artist": "Yann (talk)",
-  "license": "CC BY-SA 4.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Wheat_harvest,_Raisen_district,_Madhya_Pradesh,_India.jpg",
-  "size": [
-   1920,
-   1280
-  ],
-  "description": "Wheat harvest, Raisen district, Madhya Pradesh, India."
  }
 ]
