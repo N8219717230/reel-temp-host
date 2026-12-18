@@ -30,3 +30,4 @@
 - The Dust Bowl, 1930s (used 2026-12-15, https://youtube.com/watch?v=bTPGgloiWb0)
 - The Mayflower voyage, 1620 (used 2026-12-16, https://youtube.com/watch?v=JHPpXNTQ1b0)
 - The Columbian Exchange (used 2026-12-17, https://youtube.com/watch?v=AIXazp0dTe8)
+- The building of the Erie Canal (used 2026-12-18, https://youtube.com/watch?v=LxNUuwo05uU)
