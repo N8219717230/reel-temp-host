@@ -415,3 +415,22 @@ export function chakra(x, y, s = 1, rot = 0, a = 1) { ctx.save(); ctx.globalAlph
 export function womb(x, y, s = 1, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); const g = ctx.createRadialGradient(0, 0, 10, 0, 0, 150); g.addColorStop(0, 'rgba(242,193,78,0.8)'); g.addColorStop(1, 'rgba(242,193,78,0)'); ctx.fillStyle = g; ctx.fillRect(-160, -160, 320, 320);
   cut(P_circ(0, 0, 70), '#F3E9D2', { shadow: 0.5, edge: 4 }); cut(P_circ(0, -14, 22), '#C98F68', { shadow: 0.3, edge: 3 }); cut(() => { ctx.beginPath(); ctx.ellipse(0, 22, 24, 30, 0, 0, TAU); }, '#E07A1F', { shadow: 0.3, edge: 3 }); ctx.restore(); }
 export function zzz(x, y, t, s = 1) { for (let i = 0; i < 3; i++) { const p = ((t * 0.6 + i / 3) % 1); ctx.save(); ctx.globalAlpha = Math.sin(p * Math.PI); ctx.fillStyle = '#F3E9D2'; ctx.font = `bold ${(46 + i * 14) * s}px sans-serif`; ctx.fillText('Z', x + i * 50 * s + p * 30, y - p * 160 * s); ctx.restore(); } }
+
+// Fact 19: plough (hal), furrow line, field rows, ox-less hand plough
+export function plough(x, y, s = 1, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  cut(P_poly([[-260, -20], [-230, -50], [120, -10], [150, 40], [90, 50]]), '#6E4A30', { shadow: 0.6, edge: 4 });
+  cut(P_poly([[-30, -10], [20, -10], [60, 150], [10, 170]]), '#8A6A3F', { shadow: 0.6, edge: 4 });
+  cut(P_poly([[10, 150], [90, 150], [60, 200], [0, 190]]), '#9AA3AB', { shadow: 0.5, edge: 4 });
+  cut(P_poly([[-260, -20], [-300, -230], [-270, -236], [-215, -50]]), '#6E4A30', { shadow: 0.5, edge: 4 });
+  ctx.restore(); }
+export function furrow(x0, x1, y, p = 1, glow = 0) { if (p <= 0) return; const xe = x0 + (x1 - x0) * p; ctx.save();
+  ctx.lineCap = 'round'; ctx.strokeStyle = '#3A2A1C'; ctx.lineWidth = 30; ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(xe, y); ctx.stroke();
+  ctx.strokeStyle = '#6E4A30'; ctx.lineWidth = 14; ctx.beginPath(); ctx.moveTo(x0, y - 4); ctx.lineTo(xe, y - 4); ctx.stroke();
+  if (glow > 0) { ctx.globalAlpha = glow; ctx.strokeStyle = P.gold; ctx.lineWidth = 8; ctx.beginPath(); ctx.moveTo(x0, y - 4); ctx.lineTo(xe, y - 4); ctx.stroke(); }
+  ctx.restore(); }
+export function fieldRows(y0, n = 5, gap = 90) { for (let i = 0; i < n; i++) cut(P_rr(-300, y0 + i * gap, W + 600, 46, 20), i % 2 ? '#7A5A3A' : '#8A6A47', { shadow: 0.3, edge: 3 }); }
+export function sitaBaby(x, y, s = 1, t = 0, glow = 1) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  const g = ctx.createRadialGradient(0, 0, 10, 0, 0, 220); g.addColorStop(0, `rgba(242,193,78,${0.75 * glow})`); g.addColorStop(1, 'rgba(242,193,78,0)'); ctx.fillStyle = g; ctx.fillRect(-230, -230, 460, 460);
+  cut(() => { ctx.beginPath(); ctx.ellipse(0, 20, 120, 60, 0, 0, TAU); }, '#E07A1F', { shadow: 0.5, edge: 4 });
+  cut(P_circ(-50, -20, 52), P.skin, { shadow: 0.4, edge: 3 }); cut(P_circ(-50, -64, 30), '#2A1E1A', { shadow: 0.2, edge: 3 });
+  ctx.restore(); }

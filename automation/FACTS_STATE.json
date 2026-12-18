@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 19,
+  "next_fact": 20,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -19,7 +19,8 @@
     "Seven Chiranjivis (immortals): Ashwatthama, Bali, Vyasa, Hanuman, Vibhishana, Kripa, Parashurama (tradition)",
     "Shiva Neelkantha: drank Halahala poison from Samudra Manthan, held it in throat which turned blue (tradition)",
     "Pushpak Vimana: Vishwakarma made, Brahma gave Kubera, Ravana took, Rama returned to Kubera (tradition)",
-    "Abhimanyu heard chakravyuha entry in the womb, not exit (tradition: Subhadra fell asleep)"
+    "Abhimanyu heard chakravyuha entry in the womb, not exit (tradition: Subhadra fell asleep)",
+    "Sita's name from sita (furrow): Janaka found her while ploughing for a yajna (Valmiki Bala Kanda 66)"
   ],
   "uploaded": [
     {
@@ -129,6 +130,12 @@
       "video_id": "Pf7xGO3GI8Y",
       "title": "अभिमन्यु ने गर्भ में क्या सुना? | रामायण महाभारत तथ्य #shorts",
       "topic": "Abhimanyu said to have heard the chakravyuha secret in Subhadra's womb; Subhadra fell asleep so he learned entry but not exit (tradition; Wikipedia 'Abhimanyu' calls it later folklore, Hindupedia)"
+    },
+    {
+      "fact": 19,
+      "video_id": "swZ0roSRzug",
+      "title": "सीता नाम का अर्थ क्या है? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Sita's name from sita (furrow): Janaka found her while ploughing the field for a yajna (Valmiki Bala Kanda 66; Wikipedia 'Sita'; tradition)"
     }
   ]
 }
