@@ -16,8 +16,13 @@ for item in Q['queries']:
             ii = (p.get('imageinfo') or [{}])[0]; em = ii.get('extmetadata', {})
             meta.append({'query_id': item['id'], 'title': p['title'], 'artist': clean(em.get('Artist', {}).get('value')), 'license': clean(em.get('LicenseShortName', {}).get('value')), 'page': ii.get('descriptionurl')})
         continue
-    r = S.get('https://commons.wikimedia.org/w/api.php', params={'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': item['q'] + ' filetype:bitmap', 'gsrnamespace': 6, 'gsrlimit': 30,
+    import time
+    for _try in range(4):
+        time.sleep(3)
+        r = S.get('https://commons.wikimedia.org/w/api.php', params={'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': item['q'] + ' filetype:bitmap', 'gsrnamespace': 6, 'gsrlimit': 30,
         'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': 1920}, timeout=60).json()
+        if r.get('query'): break
+        print('retry', item['id'], str(r)[:150]); time.sleep(8)
     pages = sorted((r.get('query', {}).get('pages', {})).values(), key=lambda p: p.get('index', 99))
     n = 0
     for p in pages:
