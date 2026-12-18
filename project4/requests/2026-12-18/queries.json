@@ -1,6 +1,6 @@
 {"per": 4, "queries": [
-{"id":"lockport","q":"Erie Canal Lockport locks"},
-{"id":"boat","q":"Erie Canal packet boat mules towpath"},
-{"id":"clinton","q":"DeWitt Clinton portrait"},
-{"id":"nyc","q":"New York harbor 1830s South Street ships print"},
-{"id":"aqueduct","q":"Erie Canal aqueduct Rochester"}]}
+{"id":"lock","q":"Erie Canal lock"},
+{"id":"boat","q":"Erie Canal boat"},
+{"id":"clinton","q":"DeWitt Clinton"},
+{"id":"nyc","q":"Port of New York 19th century"},
+{"id":"buffalo","q":"Buffalo Erie Canal harbor"}]}
