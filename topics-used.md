@@ -36,3 +36,4 @@
 - The Pepsi Points Harrier jet, John Leonard's $700,008.50 check and Leonard v. PepsiCo, 1996-1999 (used 2026-12-16)
 - The theft of the Mona Lisa, Vincenzo Peruggia, Louvre 1911 (used 2026-12-17)
 - The Friendly Floatees, 28,800 bath toys lost in the Pacific 1992, Ebbesmeyer & Ingraham track ocean currents (used 2026-12-18)
+- Wojtek the soldier bear, Polish 22nd Artillery Supply Company, Monte Cassino 1944, Edinburgh Zoo (used 2026-12-19)
