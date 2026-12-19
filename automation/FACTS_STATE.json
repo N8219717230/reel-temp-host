@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 20,
+  "next_fact": 21,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -20,7 +20,8 @@
     "Shiva Neelkantha: drank Halahala poison from Samudra Manthan, held it in throat which turned blue (tradition)",
     "Pushpak Vimana: Vishwakarma made, Brahma gave Kubera, Ravana took, Rama returned to Kubera (tradition)",
     "Abhimanyu heard chakravyuha entry in the womb, not exit (tradition: Subhadra fell asleep)",
-    "Sita's name from sita (furrow): Janaka found her while ploughing for a yajna (Valmiki Bala Kanda 66)"
+    "Sita's name from sita (furrow): Janaka found her while ploughing for a yajna (Valmiki Bala Kanda 66)",
+    "Bhishma's name: born Devavrata, became Bhishma through his terrible vow of celibacy and giving up the throne (Mahabharata Adi Parva)"
   ],
   "uploaded": [
     {
@@ -136,6 +137,12 @@
       "video_id": "swZ0roSRzug",
       "title": "सीता नाम का अर्थ क्या है? | रामायण महाभारत तथ्य #shorts",
       "topic": "Sita's name from sita (furrow): Janaka found her while ploughing the field for a yajna (Valmiki Bala Kanda 66; Wikipedia 'Sita'; tradition)"
+    },
+    {
+      "fact": 20,
+      "video_id": "LDQNPG3Gt6o",
+      "title": "भीष्म का असली नाम क्या था? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Bhishma: born Devavrata; renounced throne and vowed lifelong celibacy so father Shantanu could marry Satyavati; devas showered flowers and called him Bhishma, 'of the terrible vow' (Wikipedia 'Bhishma'; vedicpeople Adi Parva ch.100; tradition)"
     }
   ]
 }

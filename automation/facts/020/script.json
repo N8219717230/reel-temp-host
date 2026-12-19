@@ -1,0 +1,29 @@
+{
+ "title": "तथ्य 20: भीष्म नाम कैसे पड़ा",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Bhishma': born Devavrata; 'Bhishma' means extreme/fierce, one who undertakes a severe vow; vowed lifelong celibacy and gave up the throne so his father Shantanu could marry Satyavati; celestials showered flowers; Shantanu gave boon of choosing his time of death",
+  "vedicpeople.com 'Bhishma's vow' (Adi Parva, Sambhava Parva ch. 100): Devavrata gave up the throne, swore lifelong brahmacharya, devas rained flowers and called him Bhishma, 'he of the terrible vow'"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, भीष्म का असली नाम, क्या था?",
+   "caps": "क्या आप *जानते हैं | *भीष्म का | *असली नाम | क्या *था"},
+  {"text": "उनका असली नाम था, देवव्रत।",
+   "caps": "उनका *असली | *नाम था | *देवव्रत"},
+  {"text": "वे राजा शांतनु के पुत्र थे।",
+   "caps": "वे *राजा | *शांतनु के | *पुत्र थे"},
+  {"text": "पिता का विवाह कराने के लिए, उन्होंने राजगद्दी छोड़ दी।",
+   "caps": "*पिता का | *विवाह कराने | के लिए *उन्होंने | *राजगद्दी | *छोड़ दी"},
+  {"text": "और जीवन भर, ब्रह्मचारी रहने की प्रतिज्ञा ली।",
+   "caps": "और *जीवन भर | *ब्रह्मचारी | रहने की *प्रतिज्ञा | *ली"},
+  {"text": "यह भीषण प्रतिज्ञा देखकर, देवताओं ने फूल बरसाए।",
+   "caps": "यह *भीषण | *प्रतिज्ञा देखकर | *देवताओं ने | *फूल बरसाए"},
+  {"text": "तभी से वे, भीष्म कहलाए, यानी भीषण प्रतिज्ञा वाले।",
+   "caps": "तभी *से वे | *भीष्म | *कहलाए | यानी *भीषण | *प्रतिज्ञा वाले"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

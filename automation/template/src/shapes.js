@@ -434,3 +434,7 @@ export function sitaBaby(x, y, s = 1, t = 0, glow = 1) { ctx.save(); ctx.transla
   cut(() => { ctx.beginPath(); ctx.ellipse(0, 20, 120, 60, 0, 0, TAU); }, '#E07A1F', { shadow: 0.5, edge: 4 });
   cut(P_circ(-50, -20, 52), P.skin, { shadow: 0.4, edge: 3 }); cut(P_circ(-50, -64, 30), '#2A1E1A', { shadow: 0.2, edge: 3 });
   ctx.restore(); }
+
+// ── Fact 20 ──
+/** falling paper flower petals (pink/gold/white) over the whole page; p = 0..1 fade-in */
+export function petals(t, n = 26, p = 1) { const cols = ['#E48FA0', '#F0B6C0', '#F2C14E', '#F3E9D2']; for (let i = 0; i < n; i++) { const x = (rnd(i + 7) * 1160 - 40) + Math.sin(t * 0.9 + i) * 40, y = ((t * (110 + rnd(i + 3) * 120) + rnd(i + 21) * 1700) % 1800) - 100; if (y > 1500) continue; ctx.save(); ctx.globalAlpha = p; ctx.translate(x, y); ctx.rotate(t * (0.6 + rnd(i)) + i); const s = 0.7 + rnd(i + 5) * 0.8; ctx.scale(s, s); cut(P_poly([[0, 0], [-22, -34], [0, -64], [22, -34]]), cols[i % 4], { shadow: 0.3, edge: 2 }); ctx.restore(); } }
