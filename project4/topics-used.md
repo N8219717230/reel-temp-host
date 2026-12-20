@@ -32,3 +32,4 @@
 - The Columbian Exchange (used 2026-12-17, https://youtube.com/watch?v=AIXazp0dTe8)
 - The building of the Erie Canal (used 2026-12-18, https://youtube.com/watch?v=LxNUuwo05uU)
 - The Cuban Missile Crisis, 1962 (used 2026-12-19, https://youtube.com/watch?v=axUTxVhlXcs)
+- The Green Revolution (used 2026-12-20, https://youtube.com/watch?v=S_59WFAMTgM)
