@@ -1,0 +1,27 @@
+{
+ "title": "तथ्य 21: द्रौपदी का जन्म अग्नि से",
+ "voice": "elevenlabs",
+ "music": "bed",
+ "lead": 0.4,
+ "outro": 1.2,
+ "sources": [
+  "Wikipedia 'Draupadi': Adi Parva; Drupada commissioned a yajna (priests Yaja and Upayaja) to get a son to slay Drona; Dhrishtadyumna emerged first from the flames, then Draupadi rose from the vedi (altar) as a grown maiden, 'ayonija' not born of a womb; Yajnaseni = patronymic of Yajnasena or 'born of the sacrificial fire'",
+  "mythlok.com, anahat.co.in, divineaarti.com, hindutone.com, mythologies.wiki: all tell Draupadi as fire-born (Yajnaseni) from King Drupada's yajna"
+ ],
+ "lines": [
+  {"text": "क्या आप जानते हैं, द्रौपदी का जन्म, कैसे हुआ था?",
+   "caps": "क्या आप *जानते हैं | *द्रौपदी का | *जन्म | कैसे *हुआ था"},
+  {"text": "महाभारत के अनुसार, वे किसी माँ के गर्भ से नहीं जन्मीं।",
+   "caps": "*महाभारत के अनुसार | वे *किसी माँ के | *गर्भ से | नहीं *जन्मीं"},
+  {"text": "राजा द्रुपद ने, एक बड़ा यज्ञ करवाया था।",
+   "caps": "*राजा द्रुपद ने | एक *बड़ा | *यज्ञ | *करवाया था"},
+  {"text": "पहले यज्ञ की अग्नि से, उनके भाई धृष्टद्युम्न प्रकट हुए।",
+   "caps": "*पहले | यज्ञ की *अग्नि से | उनके *भाई | *धृष्टद्युम्न | *प्रकट हुए"},
+  {"text": "फिर वेदी से, द्रौपदी प्रकट हुईं।",
+   "caps": "*फिर | *वेदी से | *द्रौपदी | *प्रकट हुईं"},
+  {"text": "इसीलिए उन्हें, याज्ञसेनी भी कहा जाता है।",
+   "caps": "*इसीलिए उन्हें | *याज्ञसेनी | भी *कहा जाता है"},
+  {"text": "ऐसे ही रोचक तथ्यों के लिए, चैनल को सब्सक्राइब करें।",
+   "caps": "ऐसे ही *रोचक | *तथ्यों के लिए | *चैनल को | *सब्सक्राइब करें"}
+ ]
+}

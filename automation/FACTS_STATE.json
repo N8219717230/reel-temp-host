@@ -1,6 +1,6 @@
 {
   "series": "Ramayan 3D daily facts (Hindi, Paper Atlas look)",
-  "next_fact": 21,
+  "next_fact": 22,
   "used_topics": [
     "Ram Setu built in five days",
     "Ganesha wrote the Mahabharata as Vyasa dictated",
@@ -21,7 +21,8 @@
     "Pushpak Vimana: Vishwakarma made, Brahma gave Kubera, Ravana took, Rama returned to Kubera (tradition)",
     "Abhimanyu heard chakravyuha entry in the womb, not exit (tradition: Subhadra fell asleep)",
     "Sita's name from sita (furrow): Janaka found her while ploughing for a yajna (Valmiki Bala Kanda 66)",
-    "Bhishma's name: born Devavrata, became Bhishma through his terrible vow of celibacy and giving up the throne (Mahabharata Adi Parva)"
+    "Bhishma's name: born Devavrata, became Bhishma through his terrible vow of celibacy and giving up the throne (Mahabharata Adi Parva)",
+    "Draupadi fire-born from Drupada's yajna, brother Dhrishtadyumna first; name Yajnaseni (Adi Parva)"
   ],
   "uploaded": [
     {
@@ -143,6 +144,12 @@
       "video_id": "LDQNPG3Gt6o",
       "title": "भीष्म का असली नाम क्या था? | रामायण महाभारत तथ्य #shorts",
       "topic": "Bhishma: born Devavrata; renounced throne and vowed lifelong celibacy so father Shantanu could marry Satyavati; devas showered flowers and called him Bhishma, 'of the terrible vow' (Wikipedia 'Bhishma'; vedicpeople Adi Parva ch.100; tradition)"
+    },
+    {
+      "fact": 21,
+      "video_id": "kaqgkq49K20",
+      "title": "द्रौपदी का जन्म कैसे हुआ? | रामायण महाभारत तथ्य #shorts",
+      "topic": "Draupadi born from the fire of King Drupada's yajna (Adi Parva), after twin Dhrishtadyumna; hence Yajnaseni (Wikipedia 'Draupadi', mythlok, anahat, divineaarti; tradition)"
     }
   ]
 }
