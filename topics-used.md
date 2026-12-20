@@ -37,3 +37,4 @@
 - The theft of the Mona Lisa, Vincenzo Peruggia, Louvre 1911 (used 2026-12-17)
 - The Friendly Floatees, 28,800 bath toys lost in the Pacific 1992, Ebbesmeyer & Ingraham track ocean currents (used 2026-12-18)
 - Wojtek the soldier bear, Polish 22nd Artillery Supply Company, Monte Cassino 1944, Edinburgh Zoo (used 2026-12-19)
+- London Bridge sold to Arizona, Robert McCulloch, stone by stone, Lake Havasu City 1968-1971 (used 2026-12-20)
