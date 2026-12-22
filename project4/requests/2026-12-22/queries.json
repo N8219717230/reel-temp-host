@@ -1,7 +1,7 @@
-{"per": 4, "queries": [
-{"id":"train","q":"Great Migration African American family railroad station 1940"},
-{"id":"chicago","q":"Chicago Black Belt South Side 1941 Delano"},
-{"id":"delta","q":"Mississippi Delta cotton sharecroppers 1930s"},
-{"id":"harlem","q":"Harlem 1930s street Great Migration"},
-{"id":"factory","q":"Detroit factory workers World War II African American"},
-{"id":"defender","q":"Chicago Defender newspaper"}]}
+{"per": 3, "queries": [
+{"id":"chicago","q":"Delano Chicago South Side 1941"},
+{"id":"delta","q":"Mississippi Delta cotton field 1939"},
+{"id":"harlem","q":"Harlem street 1943 Gordon Parks"},
+{"id":"train","q":"Chicago Illinois Union Station 1940s railroad passengers"},
+{"id":"migration","q":"Migration of the Negro Jacob Lawrence"},
+{"id":"stockyard","q":"Chicago stockyards workers 1940s"}]}
