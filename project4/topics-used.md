@@ -34,3 +34,4 @@
 - The Cuban Missile Crisis, 1962 (used 2026-12-19, https://youtube.com/watch?v=axUTxVhlXcs)
 - The Green Revolution (used 2026-12-20, https://youtube.com/watch?v=S_59WFAMTgM)
 - The Aral Sea disaster (used 2026-12-21, https://youtube.com/watch?v=yRp8kKnK_MU)
+- The Great Migration of African Americans (used 2026-12-22, https://youtube.com/watch?v=PDdZ3JDaJUk)
