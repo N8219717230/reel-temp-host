@@ -40,3 +40,4 @@
 - London Bridge sold to Arizona, Robert McCulloch, stone by stone, Lake Havasu City 1968-1971 (used 2026-12-20)
 - Dr. Seuss's Green Eggs and Ham, Bennett Cerf's $50 bet for a book with only 50 different words, 1960 (used 2026-12-21)
 - The Taco Liberty Bell, Taco Bell's April Fools' 1996 'purchase' of the Liberty Bell and McCurry's Lincoln-Mercury Memorial joke (used 2026-12-22)
+- Mike the Headless Chicken, Lloyd Olsen's farm, Fruita Colorado 1945, eyedropper feeding and sideshow tour (used 2026-12-23)
