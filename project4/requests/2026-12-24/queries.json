@@ -1,6 +1,6 @@
 {"per": 4, "queries": [
-{"id": "marco", "q": "Marco Polo portrait"},
-{"id": "kublai", "q": "Kublai Khan portrait"},
-{"id": "hormuz", "q": "Hormuz Island Portuguese fortress"},
-{"id": "venice2", "q": "Venice Grand Canal Rialto"}
+{"id": "marcopolo", "q": "Marco Polo"},
+{"id": "kublai", "q": "Kublai Khan"},
+{"id": "hormuz", "q": "Hormuz island"},
+{"id": "genoa", "q": "Genoa old port medieval"}
 ]}
