@@ -42,3 +42,4 @@
 - The Taco Liberty Bell, Taco Bell's April Fools' 1996 'purchase' of the Liberty Bell and McCurry's Lincoln-Mercury Memorial joke (used 2026-12-22)
 - Mike the Headless Chicken, Lloyd Olsen's farm, Fruita Colorado 1945, eyedropper feeding and sideshow tour (used 2026-12-23)
 - Peter the Great's beard tax, Russia 1698, beard tokens and the tsar's razor (used 2026-12-24)
+- The Bitcoin Pizza, Laszlo Hanyecz paid 10,000 BTC for two pizzas, 2010 (used 2026-12-25)
