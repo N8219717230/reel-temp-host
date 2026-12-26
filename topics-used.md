@@ -43,3 +43,4 @@
 - Mike the Headless Chicken, Lloyd Olsen's farm, Fruita Colorado 1945, eyedropper feeding and sideshow tour (used 2026-12-23)
 - Peter the Great's beard tax, Russia 1698, beard tokens and the tsar's razor (used 2026-12-24)
 - The Bitcoin Pizza, Laszlo Hanyecz paid 10,000 BTC for two pizzas, 2010 (used 2026-12-25)
+- The Gimli Glider, Air Canada 143 fuel pounds-vs-kilograms mix-up, glider pilot Pearson lands 767 on a race track, 1983 (used 2026-12-26)
