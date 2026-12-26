@@ -1,8 +1,8 @@
 {"per": 4, "queries": [
-{"id": "marathonplain", "q": "Plain of Marathon Greece"},
-{"id": "soros", "q": "Marathon Tumulus Soros Athenian burial mound"},
-{"id": "hoplite", "q": "Greek hoplite phalanx ancient vase"},
-{"id": "miltiades", "q": "Miltiades bust Vatican"},
-{"id": "trireme", "q": "Olympias trireme replica"},
-{"id": "persianarcher", "q": "Achaemenid Persian archer relief Persepolis"}
+{"id": "marathonplain", "q": "Marathon Greece plain"},
+{"id": "soros", "q": "Soros Marathon tumulus"},
+{"id": "hoplite", "q": "hoplite"},
+{"id": "miltiades", "q": "Miltiades"},
+{"id": "trireme", "q": "Olympias trireme"},
+{"id": "marathonbattle", "q": "Battle of Marathon painting"}
 ]}
