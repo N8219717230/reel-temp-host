@@ -1,0 +1,8 @@
+{"per": 4, "queries": [
+{"id": "cathedral", "q": "Santiago de Compostela Cathedral Obradoiro facade"},
+{"id": "shell", "q": "Camino de Santiago scallop shell waymarker"},
+{"id": "roncesvalles", "q": "Camino de Santiago Pyrenees Roncesvalles pilgrims"},
+{"id": "burgos", "q": "Burgos Cathedral Camino"},
+{"id": "pilgrims", "q": "pilgrims walking Camino de Santiago"},
+{"id": "codex", "q": "Codex Calixtinus"}
+]}
