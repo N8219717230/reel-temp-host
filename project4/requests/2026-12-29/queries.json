@@ -1,9 +1,6 @@
 {"per": 4, "queries": [
-{"id": "venice", "q": "Venice Grand Canal Doge's Palace panorama"},
-{"id": "polo", "q": "Marco Polo portrait painting"},
-{"id": "khan", "q": "Kublai Khan portrait Yuan dynasty album"},
-{"id": "hormuz", "q": "Strait of Hormuz Hormuz island"},
-{"id": "silkroad", "q": "Silk Road caravan Taklamakan desert camels"},
-{"id": "milione", "q": "Il Milione Marco Polo manuscript page"},
-{"id": "quanzhou", "q": "Quanzhou harbour old port Fujian"}
+{"id": "polo2", "q": "Marco Polo 1254 1324 Venetian explorer"},
+{"id": "caravan", "q": "camel caravan desert Silk Road"},
+{"id": "quan", "q": "Quanzhou"},
+{"id": "genoa", "q": "Genoa old port medieval"}
 ]}
