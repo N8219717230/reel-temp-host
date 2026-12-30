@@ -47,3 +47,4 @@
 - Dagen H, Sweden switches to driving on the right overnight, 3 Sept 1967 (83% had voted no in 1955, 'H' underpants) (used 2026-12-27)
 - The Cambridge Austin Seven on the Senate House roof, Gonville and Caius students, 1958 (used 2026-12-28)
 - The 1973 toilet paper panic, Johnny Carson's Dec 19 joke after Rep. Froehlich's warning, no real shortage (used 2026-12-29)
+- Félix Carvajal, the Cuban mailman's 1904 Olympic marathon (street clothes, rotten apples, a nap, 4th place) (used 2026-12-30)
