@@ -35,3 +35,4 @@
 - The Green Revolution (used 2026-12-20, https://youtube.com/watch?v=S_59WFAMTgM)
 - The Aral Sea disaster (used 2026-12-21, https://youtube.com/watch?v=yRp8kKnK_MU)
 - The Great Migration of African Americans (used 2026-12-22, https://youtube.com/watch?v=PDdZ3JDaJUk)
+- The Marco Polo journey (used 2026-12-30, https://youtube.com/watch?v=cU7rRhNp9c4)
