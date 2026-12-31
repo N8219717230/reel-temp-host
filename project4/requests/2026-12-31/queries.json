@@ -1,8 +1,8 @@
-{"per": 4, "queries": [
-{"id":"ziggurat","q":"Ziggurat of Ur"},
-{"id":"uruk","q":"Uruk Warka ruins Iraq"},
-{"id":"tablet","q":"proto-cuneiform tablet Uruk"},
-{"id":"seal","q":"Sumerian cylinder seal impression"},
-{"id":"eridu","q":"Eridu ruins Tell Abu Shahrain"},
-{"id":"standard","q":"Standard of Ur"}
+{"per": 3, "queries": [
+{"id":"zig","q":"Great Ziggurat of Ur"},
+{"id":"warka","q":"Warka Uruk"},
+{"id":"cuneiform","q":"cuneiform tablet"},
+{"id":"seal2","q":"cylinder seal Mesopotamia"},
+{"id":"eridu2","q":"Eridu"},
+{"id":"sumer","q":"Sumerian statue"}
 ]}
