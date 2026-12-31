@@ -1,0 +1,58 @@
+[
+ {
+  "file": "standard_1.jpg",
+  "query_id": "standard",
+  "title": "File:Standard of Ur - War.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg",
+  "size": [
+   1920,
+   840
+  ],
+  "description": "Standard of Ur, 26th century BC, \"War\" panel."
+ },
+ {
+  "file": "standard_2.jpg",
+  "query_id": "standard",
+  "title": "File:Denis Bourez - British Museum, London (8747049029) (2).jpg",
+  "artist": "Denis Bourez from France",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
+  "size": [
+   1920,
+   1440
+  ],
+  "description": "Standard of Ur, British Museum, London."
+ },
+ {
+  "file": "standard_3.jpg",
+  "query_id": "standard",
+  "title": "File:Standard of Ur - Peace Panel - Sumer.jpg",
+  "artist": "Juan Carlos Fonseca Mata",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_Peace_Panel_-_Sumer.jpg",
+  "size": [
+   1920,
+   1209
+  ],
+  "description": "Standard of Ur - Peace Panel - Sumer"
+ },
+ {
+  "file": "standard_4.jpg",
+  "query_id": "standard",
+  "title": "File:Standard of Ur - Peace.jpg",
+  "artist": "LeastCommonAncestor",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_Peace.jpg",
+  "size": [
+   1920,
+   879
+  ],
+  "description": "Detail of the standard of Ur in the British Museum, London.\n\"Peace\" side.\n\nDerived from File:Standard of ur peace 2013.JPG, uploaded by user:geni (distortion removed and cropped)."
+ }
+]
