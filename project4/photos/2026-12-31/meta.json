@@ -1,58 +1,170 @@
 [
  {
-  "file": "standard_1.jpg",
-  "query_id": "standard",
-  "title": "File:Standard of Ur - War.jpg",
-  "artist": "Unknown authorUnknown author",
-  "license": "Public domain",
-  "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_War.jpg",
-  "size": [
-   1920,
-   840
-  ],
-  "description": "Standard of Ur, 26th century BC, \"War\" panel."
- },
- {
-  "file": "standard_2.jpg",
-  "query_id": "standard",
-  "title": "File:Denis Bourez - British Museum, London (8747049029) (2).jpg",
-  "artist": "Denis Bourez from France",
-  "license": "CC BY 2.0",
-  "license_url": "https://creativecommons.org/licenses/by/2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
+  "file": "zig_1.jpg",
+  "query_id": "zig",
+  "title": "File:Ancient ziggurat at Ali Air Base Iraq 2005.jpg",
+  "artist": "en:User:Hardnfast",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
   "size": [
    1920,
    1440
   ],
-  "description": "Standard of Ur, British Museum, London."
+  "description": "Ancient ziggurat at Ali Air Base Iraq"
  },
  {
-  "file": "standard_3.jpg",
-  "query_id": "standard",
-  "title": "File:Standard of Ur - Peace Panel - Sumer.jpg",
-  "artist": "Juan Carlos Fonseca Mata",
+  "file": "zig_2.jpg",
+  "query_id": "zig",
+  "title": "File:Nasiriyah banner Ziggurat of Ur.png",
+  "artist": "Spc. Samantha Ciaramitaro",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Nasiriyah_banner_Ziggurat_of_Ur.png",
+  "size": [
+   1920,
+   274
+  ],
+  "description": "Great Ziggurat of Ur, Iraq near Contingency Operating Base Adder, May 18. The Ziggurat was constructed by King Ur-Nammu as a place of worship in the 21st century B.C. and today after more than 4,000 y"
+ },
+ {
+  "file": "zig_3.jpg",
+  "query_id": "zig",
+  "title": "File:Ziggarat of Ur 001.jpg",
+  "artist": "Tla2006 at English Wikipedia",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+  "size": [
+   1920,
+   837
+  ],
+  "description": "Original photo taken 1 July 2006."
+ },
+ {
+  "file": "warka_1.jpg",
+  "query_id": "warka",
+  "title": "File:Warka vase (background retouched).jpg",
+  "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_Peace_Panel_-_Sumer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Warka_vase_(background_retouched).jpg",
   "size": [
    1920,
-   1209
+   4509
   ],
-  "description": "Standard of Ur - Peace Panel - Sumer"
+  "description": "Warka vase (background retouched). The votive Vase of Warka, from Warka (ancient Uruk), Iraq. Jemdet Nasr period, 3000-2900 BCE. The Iraq Museum, Baghdad. IM19606."
  },
  {
-  "file": "standard_4.jpg",
-  "query_id": "standard",
-  "title": "File:Standard of Ur - Peace.jpg",
-  "artist": "LeastCommonAncestor",
-  "license": "CC BY-SA 3.0",
-  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Standard_of_Ur_-_Peace.jpg",
+  "file": "warka_2.jpg",
+  "query_id": "warka",
+  "title": "File:Top register, Warka Vase, from Uruk, Iraq Museum.jpg",
+  "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Top_register,_Warka_Vase,_from_Uruk,_Iraq_Museum.jpg",
   "size": [
    1920,
-   879
+   1873
   ],
-  "description": "Detail of the standard of Ur in the British Museum, London.\n\"Peace\" side.\n\nDerived from File:Standard of ur peace 2013.JPG, uploaded by user:geni (distortion removed and cropped)."
+  "description": "Top register. The votive Vase of Warka, from Warka (ancient Uruk), Iraq. Jemdet Nasr period, 3000-2900 BCE. On display at the Sumerian Gallery of the Iraq Museum, Baghdad, Iraq."
+ },
+ {
+  "file": "warka_3.jpg",
+  "query_id": "warka",
+  "title": "File:Top register, Warka Vase, from Uruk, c. 3000 BCE. Iraq Museum, Baghdad.jpg",
+  "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Top_register,_Warka_Vase,_from_Uruk,_c._3000_BCE._Iraq_Museum,_Baghdad.jpg",
+  "size": [
+   1920,
+   1816
+  ],
+  "description": "Top register. The votive Vase of Warka, from Warka (ancient Uruk), Iraq. Jemdet Nasr period, 3000-2900 BCE. On display at the Sumerian Gallery of the Iraq Museum, Baghdad, Iraq."
+ },
+ {
+  "file": "cuneiform_1.jpg",
+  "query_id": "cuneiform",
+  "title": "File:Cuneiform Akkadian clay tablet 2.jpg",
+  "artist": "Original author unknown. Translation help provided by Manuel Molina.",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_2.jpg",
+  "size": [
+   1920,
+   2102
+  ],
+  "description": "Small clay tablet with cuneiform writing on both sides (in Akkadian language), from Early Old Babylonian period. It displays an account of labor, specifically referring to numbers of bricks carried by"
+ },
+ {
+  "file": "cuneiform_2.jpg",
+  "query_id": "cuneiform",
+  "title": "File:Cuneiform Akkadian clay tablet 1.jpg",
+  "artist": "Original author unknown. Translation help provided by Manuel Molina.",
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_Akkadian_clay_tablet_1.jpg",
+  "size": [
+   1920,
+   2118
+  ],
+  "description": "Small clay tablet with cuneiform writing on both sides (in Akkadian language), from Early Old Babylonian period. It displays an account of labor, specifically referring to numbers of bricks carried by"
+ },
+ {
+  "file": "cuneiform_3.jpg",
+  "query_id": "cuneiform",
+  "title": "File:Cuneiform tablet BM62788.jpg",
+  "artist": "",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet_BM62788.jpg",
+  "size": [
+   1680,
+   1755
+  ],
+  "description": "600-500BC cuneiform tablet with instructions for dyeing wool. Found in Sippar, Neo-babylonian period."
+ },
+ {
+  "file": "eridu2_1.jpg",
+  "query_id": "eridu2",
+  "title": "File:Eridu Context Map.jpg",
+  "artist": "Gurdjieff",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Eridu_Context_Map.jpg",
+  "size": [
+   1920,
+   1242
+  ],
+  "description": "I created this map in GIS using open source data.  It shows the relationship of Eridu to other Sumerian cities, the Euphrates River at the time of 4000 BC.  The seasonal lake is taken from Landsat dat"
+ },
+ {
+  "file": "eridu2_2.jpg",
+  "query_id": "eridu2",
+  "title": "File:Eridu mound4c.8.png",
+  "artist": "User:Cush",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Eridu_mound4c.8.png",
+  "size": [
+   1920,
+   1920
+  ],
+  "description": "Rough map of the Eridu mound showing the main ziggurat, temple, and a few buildings"
+ },
+ {
+  "file": "eridu2_3.jpg",
+  "query_id": "eridu2",
+  "title": "File:Statue of a standing lion from Eridu, Iraq, c. mid-3rd millennium BCE. Iraq Museum.jpg",
+  "artist": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_a_standing_lion_from_Eridu,_Iraq,_c._mid-3rd_millennium_BCE._Iraq_Museum.jpg",
+  "size": [
+   1920,
+   2982
+  ],
+  "description": "Basalt statue of a standing lion from Eridu, southern Iraq, c. mid-3rd millennium BCE. This is the first artifact you see when you pass the ticket kiosk. On display at the Iraq Museum in Baghdad, Iraq"
  }
 ]
