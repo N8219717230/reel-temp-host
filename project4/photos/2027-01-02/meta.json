@@ -1,58 +1,86 @@
 [
  {
-  "file": "marshall_1.jpg",
-  "query_id": "marshall",
-  "title": "File:James W. Marshall statue.jpg",
-  "artist": "State of California",
-  "license": "Public domain",
-  "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:James_W._Marshall_statue.jpg",
-  "size": [
-   1275,
-   2096
-  ],
-  "description": "James W. Marshall, Discoverer of Gold in California. \nStatue erected by the State of California at Coloma, El Dorado County."
- },
- {
-  "file": "marshall_2.jpg",
-  "query_id": "marshall",
-  "title": "File:Capt. Sutter's account of the first discovery of the Gold Crop.jpg",
-  "artist": "Britton & Rey",
-  "license": "Public domain",
-  "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Capt._Sutter%27s_account_of_the_first_discovery_of_the_Gold_Crop.jpg",
+  "file": "miners_1.jpg",
+  "query_id": "miners",
+  "title": "File:The Lost Gold Rush Pioneers of the 1850's.jpg",
+  "artist": "Brenda Portillo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Lost_Gold_Rush_Pioneers_of_the_1850%27s.jpg",
   "size": [
    1920,
-   2560
+   1281
   ],
-  "description": "Text of Capt. Sutter's account (left); Marshall's portrait in profile (right) above a view of Coloma with Sutter's Mill. Caption at right of Marshall's portrait: Portait [sic] of Mr. Marshal [sic], ta"
+  "description": "This is a photo I have taken of Pioneer Cemetery in San Andreas, CA. Here lies pioneers that lost their lives while trying to strike it rich with the California Gold Rush of the 1850's. These cemetery"
  },
  {
-  "file": "marshall_3.jpg",
-  "query_id": "marshall",
-  "title": "File:Capt. Sutter's account of the first discovery of the Gold Crop Edit.jpg",
-  "artist": "Britton & Rey",
-  "license": "Public domain",
-  "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Capt._Sutter%27s_account_of_the_first_discovery_of_the_Gold_Crop_Edit.jpg",
+  "file": "sf_1.jpg",
+  "query_id": "sf",
+  "title": "File:Belli Building.jpg",
+  "artist": "Dale Cruse",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Belli_Building.jpg",
   "size": [
    1920,
-   2560
+   1439
   ],
-  "description": "Text of Capt. Sutter's account (left); Marshall's portrait in profile (right) above a view of Coloma with Sutter's Mill. Caption at right of Marshall's portrait: Portait [sic] of Mr. Marshal [sic], ta"
+  "description": "San Francisco Landmark #9\nBelli Building\n722 Montgomery Street Between Washington and Jackson\nBuilt 1851\nOriginally built in 1849 or 1850 and destroyed by fire in 1851, the Belli Building was immediat"
  },
  {
-  "file": "marshall_4.jpg",
-  "query_id": "marshall",
-  "title": "File:Capt. Sutter's account of the first discovery of the Gold.jpg",
-  "artist": "Britton & Rey",
-  "license": "Public domain",
-  "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Capt._Sutter%27s_account_of_the_first_discovery_of_the_Gold.jpg",
+  "file": "panning_1.jpg",
+  "query_id": "panning",
+  "title": "File:Gold nugget (Australia) 4 (16848647509).jpg",
+  "artist": "James St. John",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_nugget_(Australia)_4_(16848647509).jpg",
   "size": [
    1920,
-   2477
+   1239
   ],
-  "description": "Text of Capt. Sutter's account (left); Marshall's portrait in profile (right) above a view of Coloma with Sutter's Mill. Caption at right of Marshall's portrait: Portait [sic] of Mr. Marshal [sic], ta"
+  "description": "Gold nugget from Australia. (public display,  Field Museum of Natural History, Chicago, Illinois, USA). The Australian rock shown above is a large, nearly four pound mass of gold.  The irregularly-dis"
+ },
+ {
+  "file": "panning_2.jpg",
+  "query_id": "panning",
+  "title": "File:Gold Fever Trail, Big Bear, California - 53761539664.jpg",
+  "artist": "RuggyBearLA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_Fever_Trail,_Big_Bear,_California_-_53761539664.jpg",
+  "size": [
+   1920,
+   1445
+  ],
+  "description": "Take a journey into the 1860s when eager prospectors from across the country - and some internationals - flocked to Big Bear Valley in search of the 'mother lode'. Welcome to Gold Rush country!\nThe hi"
+ },
+ {
+  "file": "panning_3.jpg",
+  "query_id": "panning",
+  "title": "File:Gold Fever Trail, Big Bear, California - 53763708345.jpg",
+  "artist": "RuggyBearLA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_Fever_Trail,_Big_Bear,_California_-_53763708345.jpg",
+  "size": [
+   1920,
+   1445
+  ],
+  "description": "Take a journey into the 1860s when eager prospectors from across the country - and some internationals - flocked to Big Bear Valley in search of the 'mother lode'. Welcome to Gold Rush country!\nThe hi"
+ },
+ {
+  "file": "panning_4.jpg",
+  "query_id": "panning",
+  "title": "File:Gold Fever Trail, Big Bear, California - 53762489383.jpg",
+  "artist": "RuggyBearLA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Gold_Fever_Trail,_Big_Bear,_California_-_53762489383.jpg",
+  "size": [
+   1920,
+   1445
+  ],
+  "description": "Take a journey into the 1860s when eager prospectors from across the country - and some internationals - flocked to Big Bear Valley in search of the 'mother lode'. Welcome to Gold Rush country!\nThe hi"
  }
 ]
