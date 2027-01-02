@@ -50,3 +50,4 @@
 - Félix Carvajal, the Cuban mailman's 1904 Olympic marathon (street clothes, rotten apples, a nap, 4th place) (used 2026-12-30)
 - Switzerland accidentally invades Liechtenstein, 170 Swiss soldiers lost in the rain, 2007 (used 2026-12-31)
 - The Dreadnought hoax, Horace de Vere Cole and friends (incl. Virginia Woolf) fake Abyssinian princes tour HMS Dreadnought, 'bunga bunga', 1910 (used 2027-01-01)
+- The Gävle Goat, Sweden's giant straw Yule goat, 1966 on: burned, stolen, hit by a Volvo, flaming-arrow Santa 2005, ice armor 2012, eaten by jackdaws 2023 (used 2027-01-02)
