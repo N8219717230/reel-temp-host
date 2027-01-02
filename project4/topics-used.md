@@ -38,3 +38,4 @@
 - The Marco Polo journey (used 2026-12-30, https://youtube.com/watch?v=cU7rRhNp9c4)
 - The Sumerians and the first cities (used 2026-12-31, https://youtube.com/watch?v=52g6glpmN-o)
 - The Battle of Marathon, 490 BCE (used 2027-01-01, https://youtube.com/watch?v=8bSrqrGtyOI)
+- The Gold Rush of 1849 (used 2027-01-02, https://youtube.com/watch?v=boEOzBqrI3g)
